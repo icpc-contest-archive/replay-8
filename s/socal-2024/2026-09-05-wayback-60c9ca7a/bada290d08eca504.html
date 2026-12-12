@@ -1,0 +1,212 @@
+
+<html>
+<head>
+<meta charset="utf-8">
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="http://socalcontest.org/current/interactive.shtml">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+<title>Posing Interactive Contest Problems in the ICPC Scoring Model</title>
+<link rel="stylesheet" type="text/css" href="https://web.archive.org/web/20240229225523/http://socalcontest.org/classes/toc.css">
+</head>
+<body background="https://web.archive.org/web/20240229225523/http://socalcontest.org/current/images/tocbk.gif">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="http://socalcontest.org/current/interactive.shtml">http://socalcontest.org/current/interactive.shtml (2024-02-29 22:55)</a> (Wayback snapshot 2024-02-29 22:55; website copy, 11 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/socal-2024.html">socal-2024</a> &middot; <a href="https://web.archive.org/web/20240229225523/http://socalcontest.org/current/interactive.shtml">wayback</a> &middot; <a href="http://socalcontest.org/current/interactive.shtml">live</a></div>
+
+<font color="#000080" face="Arial, Helvetica, Verdana">
+
+<center>
+<font size="+2">
+<strong>Posing Interactive Contest Problems in the ICPC Scoring Model</strong><br>
+</font>
+Ed Skochinski, Jefery Roberts, and Marc Furon<br>
+ACM ICPC Competitive Learning Symposium, April 2008<br>
+Banff, Alberta, Canada<br>
+</center>
+<br>
+<table border="0" width="100%">
+<tr>
+  <td align=left><hr></td>
+  <td align=center nowrap width="10%"><font size="-1"><strong>
+    Updated
+    
+    </strong></font></td>
+  <td align=right><hr></td>
+</tr>
+</table>
+
+<h3>2008 Competitive Learning Institute Symposium</h3>
+<ul>
+    <li><a href="https://web.archive.org/web/20240229225523/http://socalcontest.org/current/interactive/CLSPaper.pdf">Proceedings Excerpt</a> (.pdf)  Please cite this paper as<br>
+        E. Skochinski, J. Roberts, and M. Furon<br>
+        Posing Interactive Contest Problems in the ICPC Scoring Model<br>
+        ACM ICPC Competitive Learning Symposium<br>
+        April, 2008
+    <li><a href="https://web.archive.org/web/20240229225523/http://socalcontest.org/current/interactive/CLIS2008Presentation.pdf">Presentation Slides</a> (.pdf)
+</ul>
+
+<h3>Maze Problem from the 2004-05 Southern California Regional ICPC Contest</h3>
+<ul>
+    <li><a href="https://web.archive.org/web/20240229225523/http://socalcontest.org/current/interactive/maze.pdf">Problem Description</a> (.pdf)
+    <li><a href="https://web.archive.org/web/20240229225523/http://socalcontest.org/current/interactive/maze.txt">Sample Input</a> (text)
+    <li><a href="https://web.archive.org/web/20240229225523/http://socalcontest.org/current/interactive/mazeserver.c">Server Source Code</a> (.c)
+    <li>ubgets.c - robust, timed, unbuffered gets()&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<em>undergoing modifications for release</em>
+    <li><a href="https://web.archive.org/web/20240229225523/http://socalcontest.org/current/interactive/maze.c">C Client Source Code</a> (.c)
+    <li><a href="https://web.archive.org/web/20240229225523/http://socalcontest.org/current/interactive/maze2.java">Java Client Source Code</a> (.java)
+</ul>
+
+<p>
+The Maze problem was the Southern California Region's first attempt at an
+interactive problem.  It was an experimental problem chosen for its
+familiar nature and ease of implementation of the server process.  The
+only variation on the classical maze was the hexagonal rather than
+orthogonal grid.
+The problem introduced some key concepts: the use of Linux
+named pipes as the interprocess communications (IPC) method,
+the ability to isolate the client and server
+for debugging purposes, mapping client (mis)behavior to standard
+judging responses, detailed scrutiny of the configuration file,
+and a transcript file.
+</p>
+
+<p>
+The server process was not very sophisticated.  It did not
+reason or play against the client process; it was a neutral
+responder, exposing the layout of the maze move-by-move as the
+client probed neighboring gridspaces.
+Although secure and robust, the maze server lacked
+the console (interactive terminal) prompting of UniClue, the 
+2006-07 interactive problem.  Many protocol and handshaking
+errors were judged as RUNTIME ERROR, allowing the judges
+to add explanatory text to their responses.
+  Additionally, the transcript was not
+a true transcript, rather it reported the client and server
+conversation with maze coordinate information.  This early
+transcript was useful, but could not be filtered easily for
+feedback into the client or server.  
+</p>
+
+<p>
+Contestants had full access to the server executable during the contest,
+but the judges' test configuration files were hidden, just as the
+judges' test cases for traditional "batch" problems were exposed
+only to submitted runs. 
+Contestants used the sample configuration file just as they would
+use sample input files for traditional batch problems.  To further
+test their client programs, contestants were instructed how to
+form their own configuration files.  The server had to
+read these new configuration files, and it had to diagnose 
+and reject configuration errors to prevent the server from
+aborting or behaving in a misleading fashion.
+</p>
+
+<p>
+The server gives quite detailed error messages; this benefits
+the judges during server and solution (client) development.  
+Contestants see these exact same messages during their client
+development, but submitted runs return only the standard
+judging responses.  This level of detail guided the contestants
+past handshaking and protocol errors, letting them concentrate
+on the interactive nature of the problems.
+</p>
+
+<p>
+Transcripts from submitted runs were
+<strong>never</strong> returned to the contestants.
+</p>
+
+<h3>UniClue Problem from the 2006-07 Southern California Regional ICPC Contest</h3>
+<ul>
+    <li><a href="https://web.archive.org/web/20240229225523/http://socalcontest.org/current/interactive/uniclue.pdf">Problem Description</a> (.pdf)
+    <li><a href="https://web.archive.org/web/20240229225523/http://socalcontest.org/current/interactive/sample4.in">Sample Input</a> (text)
+    <li><a href="https://web.archive.org/web/20240229225523/http://socalcontest.org/current/interactive/CLISuniclues.c">Server Source Code</a> (.c)
+    <li>ubgets.c - robust, timed, unbuffered gets()&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<em>undergoing modifications for release</em>
+    <li><a href="https://web.archive.org/web/20240229225523/http://socalcontest.org/current/interactive/unicluec.java">Java Client Source Code</a> (.java)
+</ul>
+
+<p>
+UniClue implemented a subset of the Hasbro "Clue" (Cluedo) game.  Using the experience
+gained from the earlier maze problem, console (terminal) I/O prompting was
+added to allow a user to know when it was the human-as-client's turn to talk.
+UniClue's protocol was still simple, but more complicated than maze.
+Maze's cautious response of RUNTIME ERROR to protocol violations was replaced with
+PRESENTATION ERROR (read the proceedings excerpt for an explanation).
+In addition to prompting, the reporting of protocol errors was enhanced and
+enforcement of protocol violations was relaxed for console I/O.  
+</p>
+
+<p>
+Transcripts became true records of the dialog between client and server.
+A few simple text editing commands could be used to separate client
+messages for subsequent feedback to the standalone server.
+</p>
+
+<p>
+The server itself became more sophisticated: it played against the client with
+a limited defensive strategy.  The configuration file was correspondingly more
+complex, and the code to validate contestants' configurations grew accordingly.
+</p>
+
+<p>
+Contestants had full access to the server executable during the contest,
+but the judges' test configuration files were hidden, just as the
+judges' test cases for traditional "batch" problems were exposed
+only to submitted runs.
+Contestants used the sample configuration file just as they would
+use sample input files for traditional batch problems.  To further
+test their client programs, contestants were instructed how to
+form their own configuration files.  The server had to
+read these new configuration files, and it had to diagnose
+and reject configuration errors to prevent the server from
+aborting or behaving in a misleading fashion.
+</p>
+
+<p>
+The server gives quite detailed error messages; this benefits
+the judges during server and solution (client) development.
+Contestants see these exact same messages during their client
+development, but submitted runs return only the standard
+judging responses.  This level of detail guided the contestants
+past handshaking and protocol errors, letting them concentrate
+on the interactive nature of the problems.
+</p>
+
+<p>
+Transcripts from submitted runs were
+<strong>never</strong> returned to the contestants.
+</p>
+
+<table border="0" width="100%">
+<tr>
+  <td align=left width="1%">
+</td>
+  <td align=left><hr></td>
+  <td align=center nowrap width="10%"><font size="-1">Posted on Sat, 23-Jan-2021 14:17:57 MST
+
+</font></td>
+  <td align=right><hr></td>
+  <td align=right width="1%"><font size="-2"><!--
+Do not attempt to post this file as is to a web server.  This file, svnversion.shtml,
+is a placeholder for the following sequency of commands:
+
+  $ cp svnversion.shtml /tmp
+  $ svnversion >> /tmp/svnversion.shtml
+  # edit svnversion to retain only the appropriate HEAD value (global revision).
+  $ ftp $webhost
+  ftp> cd current
+  ftp> put /tmp/svnversion.shtml svnversion.shtml
+-->
+241M
+</font></td>
+</tr>
+</table>
+<table border="0" width="100%">
+<tr>
+  <td align=left><font size="-1">Copyright &#169; 2008 ACM Southern California Regional Programming Contest</font></td>
+  <td align=right><font size="-1"><font face='Courier'>&#60;&#119;&#101;&#98;&#109;&#97;&#115;&#116;&#101;&#114;&#64;&#115;&#111;&#99;&#97;&#108;&#99;&#111;&#110;&#116;&#101;&#115;&#116;&#46;&#111;&#114;&#103;&#62;</font>
+</font></td>
+</tr>
+</table>
+</body>
+</html>
+

@@ -1,0 +1,82 @@
+@font-face {
+	font-family: 'icomoon';
+	src:  url('https://web.archive.org/web/20240817070954im_/https://www.cis.um.edu.mo/icpc2023/resources/fonts/icomoon.eot?4p86ib');
+	src:  url('https://web.archive.org/web/20240817070954im_/https://www.cis.um.edu.mo/icpc2023/resources/fonts/icomoon.eot?4p86ib#iefix') format('embedded-opentype'),
+	  url('https://web.archive.org/web/20240817070954im_/https://www.cis.um.edu.mo/icpc2023/resources/fonts/icomoon.ttf?4p86ib') format('truetype'),
+	  url('https://web.archive.org/web/20240817070954im_/https://www.cis.um.edu.mo/icpc2023/resources/fonts/icomoon.woff?4p86ib') format('woff'),
+	  url('https://web.archive.org/web/20240817070954im_/https://www.cis.um.edu.mo/icpc2023/resources/fonts/icomoon.svg?4p86ib#icomoon') format('svg');
+	font-weight: normal;
+	font-style: normal;
+	font-display: block;
+  }
+  
+  [class^="icon-"], [class*=" icon-"] {
+	/* use !important to prevent issues with browser extensions that change fonts */
+	font-family: 'icomoon' !important;
+	speak: never;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	line-height: 1;
+  
+	/* Better Font Rendering =========== */
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+  }
+  
+  .icon-arrow_drop_up:before {
+	content: "\e906";
+  }
+  .icon-keyboard_arrow_up:before {
+	content: "\e907";
+  }
+  .icon-navigation-2:before {
+	content: "\e902";
+  }
+  .icon-navigation:before {
+	content: "\e903";
+  }
+  .icon-arrow-outline-left:before {
+	content: "\e904";
+  }
+  .icon-arrow-outline-down:before {
+	content: "\e905";
+  }
+  .icon-circle-down:before {
+	content: "\ea43";
+  }
+  .icon-circle-left:before {
+	content: "\ea44";
+  }
+  .icon-swim:before {
+	content: "\e900";
+  }
+  .icon-float:before {
+	content: "\e900";
+  }
+  .icon-move:before {
+	content: "\e900";
+  }
+  .icon-navigate:before {
+	content: "\e900";
+  }
+  .icon-circle-up:before {
+	content: "\ea41";
+  }
+  .icon-circle-down:before {
+	content: "\ea43";
+  }
+  .icon-circle-left:before {
+	content: "\ea44";
+  }
+  .icon-bars:before {
+	content: "\e901";
+  }
+  .icon-navicon:before {
+	content: "\e901";
+  }
+  .icon-reorder:before {
+	content: "\e901";
+  }
+  

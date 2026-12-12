@@ -1,0 +1,72 @@
+<html><HEAD>
+<meta charset="utf-8">
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="http://socalcontest.org/current/prev_probs/piano.html">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+<TITLE>FlatLand Piano Movers</TITLE>
+</HEAD>
+<BODY>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="http://socalcontest.org/current/prev_probs/piano.html">http://socalcontest.org/current/prev_probs/piano.html (2022-12-09 18:21)</a> (Wayback snapshot 2022-12-09 18:21; website copy, 18 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/socal-2023.html">socal-2023</a> &middot; <a href="https://web.archive.org/web/20221209182157/http://socalcontest.org/current/prev_probs/piano.html">wayback</a> &middot; <a href="http://socalcontest.org/current/prev_probs/piano.html">live</a></div>
+
+<I><center>Southern California Regional of the ACM International Collegiate Programming Contest</I></center><HR>
+
+<H1 align=center><i> PREVIOUS CONTEST 
+PROBLEM</i></H1>
+<HR>
+
+<H2> FlatLand Piano Movers </H2>
+<P>
+FlatLand Piano Movers, as part of their Total Quality Management project, has
+decided to focus on the job estimation process.  Part of this process involves
+walking the proposed paths that are to be used to move a piano to see if it
+will fit through corridors and around corners.  Now this is harder than it
+might seem, since FlatLand is a 2-dimensional world.
+<P>
+FlatLand pianos are rectangles of various sizes. FlatLand building
+codes require all turns in corridors to be right angle turns and
+prohibit ``T'' intersections.
+All dimensions are in furlongs. You can assume that each portion of
+a corridor is long enough so that other corners or doors into rooms don't
+have any effect on getting around a turn. You can also assume that
+the piano is narrower than the width of any corridor.
+Note that the piano actually
+has to turn in the corner, since it can only be pushed or pulled on
+one of its shorter sides (there are no square pianos). 
+<P>
+Your team's job is to write a program for a palmtop computer that will
+determine if a given piano will fit around a corner in a corridor.
+<P>
+The input consists of a series of lines up to 80 columns in width followed by
+the end-of-file.  Each
+line consists of a series of number pairs. The numbers of a pair are separated
+by a comma and the pairs are separated by at least one space. The first pair
+is the size of a piano, and the remaining pairs are the widths of corridors on
+each side of the turns.  Consider the example:
+<P>
+ 600,200 300,500 837,500 350,350  <P> This is a 600 by 200
+piano. The first turn is from a 300 furlong wide corridor through a right
+angle turn into a 500 furlong wide corridor.  The next turn is from an 837
+furlong wide corridor into one 500 furlongs wide. The last turn is from a 350
+furlong wide corridor into another 350 furlong wide corridor.
+<P>
+For each piano, your program is to produce a yes-or-no answer for each turn.
+If the piano will fit around the turn, print ``Y'';  if not,
+print ``N''.  The results for each piano should be printed on a separate line.
+<P>
+<H3> Sample Input</H3>
+<PRE>
+600,200   300,500   837,500  350,350 
+137,1200 600,500 600,400
+</PRE>
+<H3> Sample Output</H3>
+<PRE>
+YYN
+YN
+</PRE>
+<P>
+<BR><HR>
+Copyright &#169; 1995 ACM Southern California Regional Programming Contest
+</BODY>
+</html>

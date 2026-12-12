@@ -1,0 +1,147 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html>
+
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="http://socalcontest.org/current/prev_probs/ned.htm">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+<meta http-equiv="Content-Type"
+content="text/html; charset=utf-8">
+<meta name="GENERATOR" content="Microsoft FrontPage 2.0">
+<title></title>
+</head>
+
+<body>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="http://socalcontest.org/current/prev_probs/ned.htm">http://socalcontest.org/current/prev_probs/ned.htm (2022-12-09 19:18)</a> (Wayback snapshot 2022-12-09 19:18; website copy, 18 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/socal-2023.html">socal-2023</a> &middot; <a href="https://web.archive.org/web/20221209191851/http://socalcontest.org/current/prev_probs/ned.htm">wayback</a> &middot; <a href="http://socalcontest.org/current/prev_probs/ned.htm">live</a></div>
+
+
+<p align="center"><i>Southern California Regional of the ACM
+International Collegiate Programming Contest</i></p>
+
+<hr>
+
+<h1 align="center"><i>PREVIOUS CONTEST PROBLEM</i></h1>
+
+<hr>
+
+<p><font size="5"><strong>Named Extension Dialing</strong></font></p>
+
+<p>The marketing research group of the S&amp;TC (String &amp; Tin
+Can) telephone company recently concluded its analysis of
+leading-edge services that could be developed for its CENTREX
+(business user) customers. The analysis showed that &quot;Named
+Extension Dialing'' (NED) has the highest profit potential. To
+maximize profit by minimizing non-recurring expenses, S&amp;TC
+has contracted your team to develop a module for the automated
+attendant system that implements NED.</p>
+
+<p>Currently when a call is placed to a business' primary number,
+the caller is greeted with the pleasant, and almost human,
+message &quot;You have reached XYZ Corporation. If you know your
+party's extension, please dial it now, or stay on the line for an
+operator.'' NED will allow the sentence, &quot;If you know your
+party's name, dial the first letter of the first name followed by
+the first letters of the last name of your party now,'' to be
+added to the message.</p>
+
+<p>Input to your software module will be a directory of names and
+extensions, one per line, followed by lines containing arbitrary
+numeric strings dialed by people calling XYZ Corporation. Each
+directory entry consists of a first name, one space, a last name,
+one space, and a 4-digit phone extension. Names can contain any
+combination of up to twenty lower and upper case letters. No
+input line will exceed 80 characters.</p>
+
+<p>For each dialed number, the program is to output, on one line
+starting in the first column, the list of extensions to which the
+number could be referring. If the dialed number exactly matches
+an extension, output the extension; otherwise, output the list of
+extensions that correspond with names that match the dialed
+number. Multiple extensions that match a dialed number are to be
+separated from each other by single spaces. The dialed number
+must match the characters in the name exactly. (Homophonic
+matching of names was already completed in an earlier contest.)
+If the input fails to match any names or extensions, output 0.</p>
+
+<p>&nbsp;</p>
+<div align="center"><center>
+
+<table border="2" cellpadding="2">
+    <tr>
+        <td align="center" width="47"><p align="center"><br>
+        1</p>
+        </td>
+        <td align="center" width="47"><p align="center">ABC<br>
+        2</p>
+        </td>
+        <td align="center" width="47"><p align="center">DEF<br>
+        3</p>
+        </td>
+    </tr>
+    <tr>
+        <td align="center" width="47"><p align="center">GHI<br>
+        4</p>
+        </td>
+        <td align="center" width="47"><p align="center">JKL<br>
+        5</p>
+        </td>
+        <td align="center" width="47"><p align="center">MNO<br>
+        6</p>
+        </td>
+    </tr>
+    <tr>
+        <td align="center" width="47"><p align="center">PQRS<br>
+        7</p>
+        </td>
+        <td align="center" width="47"><p align="center">TUV<br>
+        8</p>
+        </td>
+        <td align="center" width="47"><p align="center">WXYZ<br>
+        9</p>
+        </td>
+    </tr>
+    <tr>
+        <td align="center" width="47"><p align="center"><br>
+        *</p>
+        </td>
+        <td align="center" width="47"><p align="center"><br>
+        0</p>
+        </td>
+        <td align="center" width="47"><p align="center"><br>
+        #</p>
+        </td>
+    </tr>
+</table>
+</center></div>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<p align="center"><em>Sample Input</em></p>
+
+<p><font face="Courier">Barry Charles 4384<br>
+John Smith 2315<br>
+Susan Small 5764<br>
+Alexis Baxter 4652<br>
+Kim Rohde 6678<br>
+22<br>
+5764<br>
+2345<br>
+22298</font></p>
+
+<p>&nbsp;</p>
+
+<p align="center"><em>Sample Output</em></p>
+
+<p><font face="Courier">4384 4652<br>
+5764<br>
+0<br>
+4652</font></p>
+<P>
+<BR><HR>
+Copyright &#169; 1996 ACM Southern California Regional Programming Contest
+</body>
+</html>

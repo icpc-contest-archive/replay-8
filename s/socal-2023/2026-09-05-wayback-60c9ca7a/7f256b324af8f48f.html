@@ -1,0 +1,130 @@
+<html><HEAD>
+<meta charset="utf-8">
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="http://socalcontest.org/current/prev_probs/vote.html">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+<TITLE>Swamp County Supervisors</TITLE>
+</HEAD>
+<BODY>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="http://socalcontest.org/current/prev_probs/vote.html">http://socalcontest.org/current/prev_probs/vote.html (2022-12-09 19:00)</a> (Wayback snapshot 2022-12-09 19:00; website copy, 23 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/socal-2023.html">socal-2023</a> &middot; <a href="https://web.archive.org/web/20221209190001/http://socalcontest.org/current/prev_probs/vote.html">wayback</a> &middot; <a href="http://socalcontest.org/current/prev_probs/vote.html">live</a></div>
+
+<I><center>Southern California Regional of the ACM International Collegiate
+ Programming Contest</I></center><HR>
+<H1 align=center><i> PREVIOUS CONTEST PROBLEM</i></H1>
+<HR>
+<H2> Swamp County Supervisors  </H2>
+<P>
+The smell of rebellion is rising over Swamp County. The county is 
+
+geographically split into various bogs, each represented by a supervisor on the
+
+Board of Supervisors.  Since the bogs have varying populations, each supervisor
+
+has votes in proportion to the total population of the county, with a majority
+
+of the total votes needed for an ordinance to pass. The smaller bogs
+
+feel that they have no say on the Board because, in fact, the votes 
+
+of the largest bogs completely determine the outcome of a vote.
+
+The smaller bogs might as well have zero votes.
+
+<P>
+
+Your team's job is to write some software to aid in finding a fairer 
+
+voting plan.  The Board has agreed to consider a charter amendment that
+
+would make the number of votes 
+
+needed to pass an ordinance a total other than that needed for a simple
+
+majority.  Given the number of votes each bog holds, and the number of votes
+
+necessary to win (which could be more or less than a majority of
+
+the total votes), your program is to calculate the Banzhaf power index for 
+
+each bog.
+
+<P>
+
+Given the set of all possible votes, the Banzhaf power index for a bog
+
+is the number of times it could change the outcome of the vote on an
+
+ordinance from failure to passage.
+
+<P>
+
+Input to your program consists of a series of lines of at most 80 characters.
+
+Each line consists of a series of numbers separated from each other by at
+
+least one space.  The first number in a line is the minimum number of votes 
+
+needed for passage of an ordinance.  The rest of the numbers are the votes 
+
+held by each bog.
+
+(For example, in the first line of the sample input below, the number of 
+
+votes needed to pass an ordinance is 17.  There are six bogs, with votes of
+
+1, 7, 3, 12, 9, and 1 respectively.)
+
+<P>
+
+For each case represented by an input line, your program is to
+
+print the power index of each bog.
+
+Output for each case should appear on a separate line, starting
+
+in the first column, with each power index separated from the others by
+
+single spaces.  The order of the power indexes on each line must correspond
+
+to the input order of the votes for each bog.
+
+<P>
+
+Swamp County will never be divided into more than 27 bogs--there's a limit to
+
+the number of lunches the lobbyists will buy.
+
+<P>
+
+<H3> Sample Input </H3>
+
+<PRE>
+
+17 1 7 3 12 9 1
+
+2000 214 306 298 274 270 261 246 404 241 240 240 238 224 333 210
+
+12 1 7 3 12 9 1
+
+2200 214 306 298 274 270 261 246 404 241 240 240 238 224 333 210
+
+ <H3> Sample Output</H3>
+
+<PRE>
+
+2 14 2 18 14 2 
+
+2666 3934 3806 3474 3418 3218 3094 4734 3022 3006 3006 2978 2798 4402 2622 
+
+1 5 5 19 11 1 
+
+2453 3593 3493 3183 3137 3051 2841 4817 2777 2763 2763 2741 2527 4035 2395 
+
+</PRE>
+<P>
+<BR><HR>
+Copyright &#169; 1995 ACM Southern California Regional Programming Contest
+</BODY>
+</html>

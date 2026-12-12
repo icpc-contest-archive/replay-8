@@ -1,0 +1,192 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html>
+
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="http://socalcontest.org/current/prev_probs/cribbage.htm">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+<meta http-equiv="Content-Type"
+content="text/html; charset=utf-8">
+<meta name="GENERATOR" content="Microsoft FrontPage 2.0">
+<title>Cribbage Hand Scoring</title>
+</head>
+
+<body>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="http://socalcontest.org/current/prev_probs/cribbage.htm">http://socalcontest.org/current/prev_probs/cribbage.htm (2022-12-09 20:17)</a> (Wayback snapshot 2022-12-09 20:17; website copy, 18 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/socal-2023.html">socal-2023</a> &middot; <a href="https://web.archive.org/web/20221209201758/http://socalcontest.org/current/prev_probs/cribbage.htm">wayback</a> &middot; <a href="http://socalcontest.org/current/prev_probs/cribbage.htm">live</a></div>
+
+
+<p align="center"><i>Southern California Regional of the ACM
+International Collegiate Programming Contest</i></p>
+
+<hr>
+
+<h1 align="center"><i>PREVIOUS CONTEST PROBLEM</i></h1>
+
+<hr>
+
+<p><font size="5"><strong>Cribbage Hand Scoring</strong></font></p>
+
+<p>Cribbage is a two-to-four player card game invented by Sir
+John Suckling, a 17th century English knight, poet, playwright,
+and gambler. As a gentlemanly game of British origin, cribbage is
+steeped in tradition and complicated rules. In a traditional
+two-player game, each player is dealt six cards. The players
+discard two cards each to form the &quot;crib,&quot; which is a
+four-card hand formed by the combination of discards. Each player
+retains a four-card hand. After discarding, the non-dealer cuts
+the remaining cards in the deck, and thedealer exposes the top
+card from the remaining cut deck to become the <em>start card</em>.
+Scoring has two distinct phases: <em>the play</em>, sometimes
+known as<em> pegging</em>, and <em>the show</em>, often known as <em>counting</em>.
+After the play, the non-dealer counts his hand, then the dealer
+counts his hand, and finally the dealer counts the crib, taking
+any points in the crib as his own.</p>
+
+<p>Your team is to write a program to score hands during the
+show. During the show, the start card becomes the fifth card for
+each player's hand and the crib. Each five-card hand is scored
+according to the following criteria:</p>
+
+<p>· The cards are ranked 1 (Ace), 2-10, Jack, Queen, King. Ace
+is always low.</p>
+
+<p>· Each unique pair scores two points. As an example, if a
+player or the crib holds the 8 of Hearts (8H), 8 of Spades (8S),
+8 of Diamonds (8D), and 2 of Clubs (2C) with the start card being
+the Ace of Spades (AS), there are three unique pairs: 8H-8S,
+8H-8D, and 8S-8D, producing six points.</p>
+
+<p>· Each unique combination of cards summing to 15 scores two
+points. Face cards (Jack, Queen, and King) have weights of 10,
+and all other cards have weights matching their pip counts. For
+example, a hand or crib containg the Ten of Hearts (TH), 6 of
+Diamonds (6D), 4 of Clubs (4C), and Ace of Hearts (AH) with the
+Jack of Clubs (JC) as the start card has two unique sets of cards
+adding up to 15: TH-4C-AH and JC-4C-AH, producing four points.</p>
+
+<p>· A four-card flush scores four points, unless in the crib. A
+four-card flush occurs when all of the cards in a player's hand
+are the same suit and the start card is a different suit. In the
+crib, a four-card flush scores no points.</p>
+
+<p>· A five-card flush scores five points. A five-card flush
+occurs when all of the cards in a player's hand or crib and the
+start card are the same suit.</p>
+
+<p>· Each unique run of three or more cards scores one point for
+each card in the run. A run is a sequence of three or more cards
+with consecutive rank. Only the longest runs possible in a hand
+are counted--if a four card run exists, the two three-card runs
+that can be made with the same cards are ignored. A hand or crib
+containing the Ace of Diamonds (AD), Jack of Spades (JS), Queen
+of Clubs (QC), and Queen of Hearts (QH) with a start card of King
+of Hearts (KH) has two unique runs of three cards: JS-QC-KH and
+JS-QH-KH, producing six points from the runs. Note: the pair of
+Queens adds an additional two points to the overall score for the
+hand.</p>
+
+<p>· Nobs scores one point. Nobs is when one of the cards in the
+four-card hand held by a player or crib is a Jack, and the suit
+of that Jack matches the suit of the start card.</p>
+
+<p>Input to the program is a series of cribbage hands to score,
+one hand per line. Each hand begins with a single character.
+&quot;h&quot; indicates that the hand is a player's hand, whereas
+&quot;c&quot; indicates the crib. A single space follows the
+&quot;h&quot; or &quot;c&quot;, followed by five card
+specifications, each separated by a single space. The first four
+cards are the player's hand, in no special order; the fifth card
+is the start card. Each card is described by two characters: the
+first character is the rank, according to the table below, and
+the second character is the suit: &quot;H&quot; for Hearts,
+&quot;D&quot; for Diamonds, &quot;S&quot; for Spades, and
+&quot;C&quot; for Clubs. </p>
+<div align="left">
+
+<table border="2" cellpadding="2">
+    <tr>
+        <td>1 (Ace)</td>
+        <td><font face="Courier">A</font></td>
+    </tr>
+    <tr>
+        <td>2 (Deuce)</td>
+        <td><font face="Courier">2</font></td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td><font face="Courier">3</font></td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td><font face="Courier">4</font></td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td><font face="Courier">5</font></td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td><font face="Courier">6</font></td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td><font face="Courier">7</font></td>
+    </tr>
+    <tr>
+        <td>8</td>
+        <td><font face="Courier">8</font></td>
+    </tr>
+    <tr>
+        <td>9</td>
+        <td><font face="Courier">9</font></td>
+    </tr>
+    <tr>
+        <td>10</td>
+        <td><font face="Courier">T</font></td>
+    </tr>
+    <tr>
+        <td>Jack</td>
+        <td><font face="Courier">J</font></td>
+    </tr>
+    <tr>
+        <td>Queen</td>
+        <td><font face="Courier">Q</font></td>
+    </tr>
+    <tr>
+        <td>King</td>
+        <td><font face="Courier">K</font></td>
+    </tr>
+</table>
+</div>
+
+<p>For each line of input there should be one line of output,
+starting with the word &quot;Hand&quot; or &quot;Crib&quot;
+corresponding to &quot;h&quot; or &quot;c&quot; from the input, a
+single space, the five-card hand as it appears in the input, a
+single space, an equal sign, a space, then the score for the
+hand, right justified in a two-character field.</p>
+
+<p>&nbsp;</p>
+
+<p align="center"><em>Sample Input</em></p>
+
+<p><font face="Courier">h 8H 8S 8D 2C AH<br>
+h TH 6D 4C AH JC<br>
+c AD JS QC QH KH<br>
+h 5S 6S 7S 8S 9C</font></p>
+
+<p>&nbsp;</p>
+
+<p align="center"><em>Sample Output</em></p>
+
+<p><font face="Courier">Hand 8H 8S 8D 2C AH = &nbsp;6<br>
+Hand TH 6D 4C AH JC = &nbsp;4<br>
+Crib AD JS QC QH KH = &nbsp;8<br>
+Hand 5S 6S 7S 8S 9C = 13</font></p>
+<P>
+<BR><HR>
+Copyright &#169; 1998 ACM Southern California Regional Programming Contest
+</body>
+</html>

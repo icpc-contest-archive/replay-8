@@ -1,0 +1,708 @@
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://vjudge.net/contest/659259">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+    
+
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="keywords" content="Online Judge, vjudge, OJ, Virtual Judge, ICPC, OnlineJudge"/>
+<meta name="robots" content="index, follow"/>
+<link rel="icon" type="image/x-icon" href="https://vjudge.net/static/favicon.ico"/>
+
+    <title>RCPC 2024 - rules: https://t.ly/KzzDM official rank: https://shorturl.at/f5zsE - Virtual Judge</title>
+
+    <meta property="og:url" content="https://vjudge.net/contest/659259"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:title" content="RCPC 2024 - rules: https://t.ly/KzzDM official rank: https://shorturl.at/f5zsE - Virtual Judge"/>
+    <meta property="og:description"
+          content="Contest [RCPC 2024 - rules: https://t.ly/KzzDM official rank: https://shorturl.at/f5zsE] in Virtual Judge"/>
+<link href="https://vjudge.net/static/bundle/e9dc855184be8526c1d6.css" rel="stylesheet"><link href="https://vjudge.net/static/bundle/54cc09eb99da70129789.css" rel="stylesheet"><link href="https://vjudge.net/static/bundle/3c560bb592a17bcd0086.css" rel="stylesheet"><link href="https://vjudge.net/static/bundle/df8e02b21dd8f60cfe0d.css" rel="stylesheet"><link href="https://vjudge.net/static/bundle/5528fffc47f434bb44cc.css" rel="stylesheet"></head>
+
+<body>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://vjudge.net/contest/659259">https://vjudge.net/contest/659259</a> (live crawl 2026-11-22; website copy, 1 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/romania-2024.html">romania-2024</a> &middot; <a href="https://web.archive.org/web/*/https://vjudge.net/contest/659259">wayback</a> &middot; <a href="https://vjudge.net/contest/659259">live</a></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark prod" id="top-nav">
+    <button class="navbar-toggler d-sm-none" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false"
+            aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarResponsive">
+        <a class="navbar-brand" href="https://vjudge.net/">
+            <img src="https://vjudge.net/static/bundle/11b24ab2156955d8f3fa.ico" height="30"/>
+            <span data-i18n="top.nav.home"></span>
+        </a>
+        <ul class="navbar-nav top-nav-primary">
+            <li class="nav-item" id="nav-problem">
+                <a class="nav-link" href="https://vjudge.net/problem" data-i18n="top.nav.problem"></a>
+            </li>
+            <li class="nav-item" id="nav-status">
+                <a class="nav-link" href="https://vjudge.net/status" data-i18n="top.nav.status"></a>
+            </li>
+            <li class="nav-item" id="nav-contest">
+                <a class="nav-link" href="https://vjudge.net/contest" data-i18n="top.nav.contest"></a>
+            </li>
+            <li class="nav-item" id="nav-workbook">
+                <a class="nav-link" href="https://vjudge.net/workbook" data-i18n="top.nav.workbook"></a>
+            </li>
+            <li class="nav-item" id="nav-user">
+                <a class="nav-link" href="https://vjudge.net/user" data-i18n="top.nav.user"></a>
+            </li>
+            <li class="nav-item" id="nav-group">
+                <a class="nav-link" href="https://vjudge.net/group" data-i18n="top.nav.group"></a>
+            </li>
+            <li class="nav-item" id="nav-article">
+                <a class="nav-link" href="https://vjudge.net/article" data-i18n="top.nav.article"></a>
+            </li>
+            <li class="nav-item" id="nav-comment">
+                <a class="nav-link" href="https://vjudge.net/comment" data-i18n="top.nav.forum"></a>
+            </li>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="javascript:void(0)" id="helpDropdown" data-bs-toggle="dropdown" data-i18n="top.nav.help"></a>
+                <div class="dropdown-menu dropdown-menu-start">
+                    <a class="dropdown-item" href="https://vjudge.net/article/2771">
+                        <i class="fa fa-question-circle-o"></i>
+                        <span data-i18n="top.nav.faq"></span>
+                    </a>
+                    <a class="dropdown-item" href="https://vjudge.net/article/97">
+                        <i class="fa fa-bug"></i>
+                        <span data-i18n="top.nav.bf"></span>
+                    </a>
+                    <a class="dropdown-item" href="https://vjudge.net/article/96">
+                        <i class="fa fa-lightbulb-o"></i>
+                        <span data-i18n="top.nav.suggestions"></span>
+                    </a>
+                    <a class="dropdown-item" href="javascript:void(0)" id="contact-us">
+                        <i class="fa fa-headphones"></i>
+                        <span data-i18n="top.nav.contact"></span>
+                    </a>
+                </div>
+            </li>
+            
+        </ul>
+        <ul class="navbar-nav top-nav-secondary ms-sm-auto">
+            <li class="nav-item top-nav-theme-item">
+                <a class="nav-link" href="javascript:void(0)" id="switchTheme"></a>
+            </li>
+            <li class="nav-item dropdown top-nav-locale-item">
+                <a class="nav-link dropdown-toggle" href="javascript:void(0)" id="switchLocale" data-bs-toggle="dropdown" data-i18n="top.nav.locale"></a>
+                <div class="dropdown-menu dropdown-menu-end switch-locale-dropdown"></div>
+            </li>
+            
+                
+                
+                    <li class="nav-item top-nav-login-item">
+                        <a class="nav-link login" href="javascript:void(0)" data-i18n="top.nav.login"></a>
+                    </li>
+                    <li class="nav-item top-nav-register-item">
+                        <a class="nav-link register" href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#registerModal" data-i18n="top.nav.register"></a>
+                    </li>
+                
+            
+        </ul>
+    </div>
+</nav>
+<div id="page-panel-toggle-slot"></div>
+
+
+<div class="container-md" style="margin-top: 30px;">
+    
+        <div class="row alert alert-info" id="contest-announcement" style="display: none;"></div>
+    
+
+    <div class="row card" id="time-info">
+        <div class="row">
+            <div class="col-3 text-start">
+                <b>
+                    <i18n>contest.view.begin</i18n>
+                    :
+                </b>
+                <span class="timestamp">1729407600000</span>
+            </div>
+            <div class="col-6 text-center">
+                <h3>
+                    <i id="btn-favorite"></i>
+                    
+                    
+                    RCPC 2024 - rules: https://t.ly/KzzDM official rank: https://shorturl.at/f5zsE
+                </h3>
+            </div>
+            <div class="col-3 text-end">
+                <b>
+                    <i18n>contest.view.end</i18n>
+                    :
+                </b>
+                <span class="timestamp">1729425600000</span>
+            </div>
+        </div>
+        <div class="row" id="contest-time-slider-container">
+            <div id="contest-time"></div>
+        </div>
+        <div class="row">
+            <div class="col-3 text-start" id="info-elapsed">
+                <b>
+                    <i18n>contest.view.elapsed</i18n>
+                    :</b>
+                <span class="elapsed" id="span-elapsed"></span>
+            </div>
+            <div class="col-6 text-center">
+                <span id="info-running"></span>
+                <span id="info-freeze" style="color: grey">
+                    (<i18n>contest.frozen</i18n>)
+                </span>
+            </div>
+            <div class="col-3 text-end" id="info-remaining">
+                <b>
+                    <i18n>contest.view.remaining</i18n>
+                    :</b>
+                <span class="remaining" id="span-remaining"></span>
+            </div>
+        </div>
+    </div>
+
+    
+        <div class="row">
+            <!-- Nav tabs -->
+            <ul class="nav nav-tabs" role="tablist" id="contest-tabs">
+                <li class="nav-item">
+                    <a class="nav-link active" data-bs-toggle="tab" href="#overview" section="overview" role="tab"
+                       data-i18n="contest.view.overview"></a>
+                </li>
+
+                
+                    <li class="nav-item">
+                        <a class="nav-link" data-bs-toggle="tab" href="#problem" section="problem" role="tab" data-i18n="contest.view.problem"></a>
+                    </li>
+                
+
+                
+                    <li class="nav-item">
+                        <a class="nav-link" data-bs-toggle="tab" href="#status" section="status" role="tab" data-i18n="contest.view.status"></a>
+                    </li>
+                
+
+                
+                    <li class="nav-item">
+                        <a class="nav-link" data-bs-toggle="tab" href="#rank" section="rank" role="tab" data-i18n="contest.view.rank">
+                            <i class='fa fa-refresh fa-spin'></i>
+                        </a>
+                    </li>
+                
+
+                <li class="nav-item">
+                    <a class="nav-link" data-bs-toggle="tab" href="#discuss" section="discuss" role="tab"
+                       data-i18n="contest.view.discuss" rel="#discuss" data-disqus-identifier="contest/659259"></a>
+                </li>
+
+                <li class="ms-auto text-end">
+                    <div class="btn-group" role="group">
+                        
+                            <button type="button" class="btn btn-secondary" id="btn-preference" data-i18n="contest.view.preference"></button>
+                        
+                        
+                            <button type="button" class="btn btn-secondary" id="btn-clone" data-i18n="contest.view.clone"></button>
+                        
+                        
+                    </div>
+                </li>
+            </ul>
+
+            <!-- Tab panes -->
+            <div class="tab-content">
+                <div class="tab-pane in active" id="overview" role="tabpanel">
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="contest_overview" class="container-fluid px-0">
+    <div class="row contest-overview-layout">
+        <aside class="col-lg-4">
+            <section id="contest-overview-meta-panel" class="contest-overview-panel">
+                <h4 data-i18n="contest.view.metadata"></h4>
+                <div id="contest-meta"></div>
+            </section>
+        </aside>
+        <main class="col-lg-8">
+            <section class="contest-overview-panel contest-overview-description-panel">
+                <div class="contest-overview-panel-actions">
+                    <a href="javascript:void(0)"
+                       id="contest-overview-text-edit-link"
+                       class="contest-overview-text-edit-link">
+                        <i class="fa fa-edit" aria-hidden="true"></i>
+                        <span data-i18n="contest.view.edit_overview_text"></span>
+                    </a>
+                </div>
+                <div id="contest-description" style="display: none"></div>
+                <div id="contest-description-ad" class="contest-description-ad" style="display: none">
+                    <ins class="adsbygoogle"
+                         style="display:block"
+                         data-ad-client="ca-pub-9098591903020457"
+                         data-ad-slot="1011472145"
+                         data-ad-format="auto"
+                         data-full-width-responsive="true"></ins>
+                </div>
+            </section>
+        </main>
+    </div>
+</div>
+
+                </div>
+                
+                    <div class="tab-pane" id="problem" role="tabpanel">
+                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="contest_problem" class="container-fluid px-0">
+    <div id="contest-problem-list-view">
+        <div class="table-responsive px-0">
+            <table id="contest-problems" class="table table-striped table-bordered" cellspacing="0" width="100%">
+                <thead></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+    <div id="contest-problem-detail-view">
+    <div class="page-panel-toggle-host d-none">
+        <button type="button"
+                class="btn btn-outline-light page-panel-toggle contest-problem-panels-toggle d-none"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#prob-left-panel"
+                aria-controls="prob-left-panel">
+            <i class="fa fa-bars" aria-hidden="true"></i>
+        </button>
+    </div>
+    <div class="row fixed-left-panel-layout">
+        <div class="offcanvas-md offcanvas-start problem-side-panel-column fixed-left-panel"
+             id="prob-left-panel"
+             tabindex="-1"
+             aria-labelledby="contest-problem-panels-title">
+            <div class="offcanvas-header d-md-none">
+                <h5 class="offcanvas-title" id="contest-problem-panels-title" data-i18n="button.panels"></h5>
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="offcanvas"
+                        data-bs-target="#prob-left-panel"
+                        aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body problem-side-panel-body">
+            <ul class="nav nav-pills problem-side-panel-section" id="problem-nav"></ul>
+
+            <div class="alert alert-danger problem-side-panel-alert" role="alert" id="prob-alert" style="display: none"></div>
+
+            <div id="prob-operation" class="problem-side-panel-section">
+                <div class="row">
+                    <div class="col-12">
+                        <button type="button" class="btn btn-outline-primary" id="problem-submit"></button>
+                    </div>
+                </div>
+                
+                    <div class="row">
+                        <div class="col-6">
+                            <a href="#" class="btn btn-secondary" id="btn-contest-status" data-i18n="contest.view.status">Status</a>
+                        </div>
+                        <div class="col-6">
+                            <a href="#" class="btn btn-secondary" id="btn-contest-my-status" data-i18n="contest.view.my_status">My Status</a>
+                        </div>
+                    </div>
+                
+                <div class="row">
+                    <div class="col-12">
+                        <a href="#" class="btn btn-secondary" id="btn-contest-problem-pdf" target="_blank">
+                            <i class="fa fa-file-pdf-o"></i> PDF
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div id="prob-properties" class="problem-side-panel-section">
+                <dl class="card row"></dl>
+            </div>
+
+            <div id="update-statements-tips"
+                 class="alert alert-info problem-side-panel-section"
+                 style="display: none; font-size: 15px; margin-bottom: 0">
+                <i18n>contest.view.statement_selection_label</i18n>:
+            </div>
+
+            <div id="prob-descriptions" class="problem-side-panel-section">
+                <div class="list-group" id="prob-descs"></div>
+            </div>
+
+            <div class="row" style="margin-top: 20px">
+                <!-- Contest sidebar -->
+                <ins class="adsbygoogle"
+                     style="display:block"
+                     data-ad-client="ca-pub-9098591903020457"
+                     data-ad-slot="9577100134"
+                     data-ad-format="auto"
+                     data-full-width-responsive="true"></ins>
+                
+            </div>
+            </div>
+        </div>
+        <div class="fixed-main-panel" id="prob-right-panel">
+            <div class="row">
+                <div id="prob-title-contest">
+                    <h2 id="problem-title"></h2>
+                    <span class="origin">
+                        <a id="problem-origin" href="#" target="_blank"></a>
+                    </span>
+                </div>
+            </div>
+            <div class="row" id="frame-description-container"></div>
+        </div>
+    </div>
+    </div>
+
+</div>
+
+                    </div>
+                
+                
+                    <div class="tab-pane" id="status" role="tabpanel">
+                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="contest_status" class="container-fluid px-0">
+    <div id="right-panel">
+        <input type="button" class="btn btn-secondary btn-md" id="refresh-all" value="Refresh" data-i18n="button.refresh" />
+        <input type="button" class="btn btn-secondary btn-md" id="reset" data-i18n="button.reset" />
+        <input type="button" class="btn btn-secondary btn-md" id="filter" data-i18n="button.filter" />
+        <div class="table-responsive px-0">
+            <table id="listStatus" class="table table-striped table-bordered" cellspacing="0" width="100%">
+                <thead>
+                <tr>
+                    <th class="run-id d-none d-xl-table-cell">ID</th>
+                    <th class="username">
+                        <i18n>status.list.username</i18n><br/>
+                        <input type="text" id="un" name="un" class="search_text"/>
+                    </th>
+                    <th class="num">
+                        <i18n>status.list.prob</i18n><br/>
+                        <select id="contest-status-num" name="num" class="form-select">
+                            <option value="" data-i18n="all"></option>
+                        </select>
+                    </th>
+                    <th class="status">
+                        <i18n>status.list.result</i18n><br/>
+                        <select id="res" name="res" class="form-select">
+                            <option value="all" data-i18n="all"></option>
+                            <option value="AC" data-i18n="status.result.accepted"></option>
+                            <option value="PE" data-i18n="status.result.presentation_error"></option>
+                            <option value="WA" data-i18n="status.result.wrong_answer"></option>
+                            <option value="TLE" data-i18n="status.result.time_limit_exceeded"></option>
+                            <option value="MLE" data-i18n="status.result.memory_limit_exceeded"></option>
+                            <option value="OLE" data-i18n="status.result.output_limit_exceeded"></option>
+                            <option value="RE" data-i18n="status.result.runtime_error"></option>
+                            <option value="CE" data-i18n="status.result.compile_error"></option>
+                            <option value="JUDGE_FAILED" data-i18n="status.result.judge_failed"></option>
+                            <option value="SUBMIT_FAILED_PERM" data-i18n="status.result.unknown_error"></option>
+                            <option value="SUBMIT_FAILED_TEMP" data-i18n="status.result.submit_failed"></option>
+                            <option value="PENDING" data-i18n="status.result.queuing_and_judging"></option>
+                        </select>
+                    </th>
+                    <th class="runtime">
+                        <i18n>status.list.time</i18n><br>(ms)
+                    </th>
+                    <th class="memory">
+                        <i18n>status.list.mem</i18n><br>(MB)
+                    </th>
+                    <th class="length d-none d-xl-table-cell">
+                        <i18n>status.list.length</i18n>
+                    </th>
+                    <th class="language">
+                        <i18n>status.list.lang</i18n><br/>
+                        <select name="language" id="language" class="form-select">
+                            <option value="" data-i18n="all"></option>
+                            
+                                <option value="C">C</option>
+                            
+                                <option value="CPP">C++</option>
+                            
+                                <option value="CSHARP">C#</option>
+                            
+                                <option value="D">D</option>
+                            
+                                <option value="GO">Go</option>
+                            
+                                <option value="HASKELL">Haskell</option>
+                            
+                                <option value="JAVA">Java</option>
+                            
+                                <option value="JAVASCRIPT">JavaScript</option>
+                            
+                                <option value="KOTLIN">Kotlin</option>
+                            
+                                <option value="LUA">Lua</option>
+                            
+                                <option value="OBJECTIVE_C">Objective-C</option>
+                            
+                                <option value="PASCAL">Pascal</option>
+                            
+                                <option value="PERL">Perl</option>
+                            
+                                <option value="PHP">PHP</option>
+                            
+                                <option value="PYTHON">Python</option>
+                            
+                                <option value="RUBY">Ruby</option>
+                            
+                                <option value="RUST">Rust</option>
+                            
+                                <option value="SCALA">Scala</option>
+                            
+                                <option value="SWIFT">Swift</option>
+                            
+                                <option value="OTHER">Other</option>
+                            
+                        </select>
+                    </th>
+                    <th class="date">
+                        <i18n>status.list.submit_time</i18n>
+                    </th>
+                </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+                    </div>
+                
+                
+                    <div class="tab-pane" id="rank" role="tabpanel">
+                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="contest_rank">
+    <div class="table-responsive contest-rank-table-scroll" id="contest-rank-table-scroll">
+        <table id="contest-rank-table" cellspacing="1"></table>
+    </div>
+    <div class="contest-rank-sticky-head" id="contest-rank-sticky-head"></div>
+    <table id="contest-rank-table-export"></table>
+
+    <div class="rank_tool">
+        <i class="fa fa-line-chart fa-3x" id="img_time_chart" title="Time chart"></i>
+    </div>
+
+    <!-- Team info modal -->
+    <div class="modal fade" id="teamInfoModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="rank-time-chart-layout">
+                        <div class="rank-time-chart-sidebar">
+                            <table class="table table-striped contest-info"></table>
+                            <div id="rank-time-chart-tooltip" class="rank-time-chart-tooltip-panel"></div>
+                        </div>
+                        <div id="rank-time-chart"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+                    </div>
+                
+                <div class="tab-pane" id="discuss" role="tabpanel">
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="contest_discuss"></div>
+
+                </div>
+            </div>
+
+        </div>
+    
+
+    
+
+</div>
+
+<textarea style="display: none" name="dataJson">{"id":659259,"title":"RCPC 2024 - rules: https://t.ly/KzzDM official rank: https://shorturl.at/f5zsE","type":0,"openness":0,"authStatus":1,"begin":1729407600000,"end":1729425600000,"freezeTime":1729425600000,"unfreezeTime":1729425600000,"enableFreeze":false,"createTime":1727672560000,"version":"d87","started":true,"ended":true,"managerId":119855,"managerName":"paul_diac","groupOwned":false,"fav":false,"description":{"format":"MD","content":""},"announcement":"","problems":[{"pid":4127853,"title":"MinQ","oj":"EOlymp","probNum":"3080","num":"A","enabledDescKeys":[355205325863399],"descBriefs":[{"key":355205325863399,"updateDate":"2024-10-20","version":1729398320000,"author":"rcpcadmin","authorKey":"user:578663","authorUserId":578663,"type":"user","lang":"ro","langDisplay":"Română","official":false,"mainOfficial":false,"publicVisible":true,"avatarUrl":"https://cn.cravatar.com/avatar/7a5c60026d3de55220fcbb78bad10737?d\u003dwavatar","remarks":"Forked from System Crawler\u0027s version (2024-10-20)"}],"properties":[{"title":"time_limit","content":"3000 ms","spoiler":false},{"title":"mem_limit","content":"262144 kB","spoiler":false},{"title":"difficulty","content":"4","spoiler":true}],"weight":1,"submitTips":"contest.view.problem_submit_tip.out_of_contest_ancient","submitMethods":[false,true,false]},{"pid":205549,"title":"Joc Norocos","oj":"Gym","probNum":"100405C","num":"B","enabledDescKeys":[355672582990428],"descBriefs":[{"key":355672582990428,"updateDate":"2024-10-20","version":1729419868000,"author":"paul_diac","authorKey":"user:119855","authorUserId":119855,"type":"user","lang":"ro","langDisplay":"Română","official":false,"mainOfficial":false,"publicVisible":true,"avatarUrl":"https://cn.cravatar.com/avatar/35582172bb17733e4792d48e2c072e2b?d\u003dretro","remarks":"Forked from System Crawler\u0027s version (2024-10-19)"}],"properties":[{"title":"time_limit","content":"1000 ms","spoiler":false},{"title":"mem_limit","content":"262144 kB","spoiler":false},{"title":"os","content":"Windows","spoiler":false},{"title":"statement","content":" \u003ca href\u003d\u0027CDN_BASE_URL/225f797e13e6f2c0218b68525c7384e5?39\u0027 target\u003d\u0027_blank\u0027\u003ePDF\u003c/a\u003e","spoiler":false},{"title":"source","content":"\u003ca href\u003d\u0027https://codeforces.com/gym/100405\u0027 target\u003d\u0027_blank\u0027\u003e2013-2014 Northwestern European Regional Contest (NWERC 2013)\u003c/a\u003e","spoiler":true}],"weight":1,"submitTips":"contest.view.problem_submit_tip.out_of_contest_ancient","languages":{"88":"Kotlin 1.9.21","89":"GNU G++20 13.2 (64 bit, winlibs)","67":"Ruby 3.2.2","28":"D DMD32 v2.105.0","91":"GNU G++23 14.2 (64 bit, msys2)","70":"PyPy 3.10 (7.3.15, 64bit)","51":"PascalABC.NET 3.8.3","96":"C# 13, .NET SDK 9","97":"F# 9, .NET SDK 9","31":"Python 3.13.2","75":"Rust 1.89.0 (2021)","54":"GNU G++17 7.3.0","32":"Go 1.22.2","98":"Rust 1.89.0 (2024)","99":"Kotlin 2.2.0","55":"Node.js 15.8.0 (64bit)","12":"Haskell GHC 8.10.1","34":"JavaScript V8 4.8.0","79":"C# 10, .NET SDK 6.0","13":"Perl 5.20.1","36":"Java 8 32bit","19":"OCaml 4.02.1","3":"Delphi 7","4":"Free Pascal 3.2.2","6":"PHP 8.1.7","7":"Python 2.7.18","9":"C# Mono 6.8","83":"Kotlin 1.7.20","40":"PyPy 2.7.13 (7.3.0)","41":"PyPy 3.6.9 (7.3.0)","20":"Scala 2.12.8","43":"GNU GCC C11 5.1.0","65":"C# 8, .NET Core 3.1","87":"Java 21 64bit"},"submitMethods":[false,false,true]},{"pid":4123515,"title":"Siruri","oj":"CSAcademy","probNum":"matching-substrings","num":"C","enabledDescKeys":[355149044253687],"descBriefs":[{"key":355149044253687,"updateDate":"2024-10-20","version":1729398527000,"author":"rcpcadmin","authorKey":"user:578663","authorUserId":578663,"type":"user","lang":"ro","langDisplay":"Română","official":false,"mainOfficial":false,"publicVisible":true,"avatarUrl":"https://cn.cravatar.com/avatar/7a5c60026d3de55220fcbb78bad10737?d\u003dwavatar","remarks":"Enunt RCPC"}],"properties":[{"title":"time_limit","content":"1500 ms","spoiler":false},{"title":"mem_limit","content":"262144 kB","spoiler":false},{"title":"code_length_limit","content":"10240 B","spoiler":false},{"title":"source","content":"\u003ca href\u003d\u0027https://csacademy.com/contest/round-48/summary/\u0027 target\u003d\u0027_blank\u0027\u003eRound #48 (Div. 2 only)\u003c/a\u003e","spoiler":true}],"weight":1,"submitTips":"contest.view.problem_submit_tip.out_of_contest_ancient","submitMethods":[true,true,false]},{"pid":4127862,"title":"Paleogenesis","oj":"EOlymp","probNum":"10350","num":"D","enabledDescKeys":[355205704161441],"descBriefs":[{"key":355205704161441,"updateDate":"2024-10-20","version":1729373209000,"author":"rcpcadmin","authorKey":"user:578663","authorUserId":578663,"type":"user","lang":"ro","langDisplay":"Română","official":false,"mainOfficial":false,"publicVisible":true,"avatarUrl":"https://cn.cravatar.com/avatar/7a5c60026d3de55220fcbb78bad10737?d\u003dwavatar","remarks":"Forked from System Crawler\u0027s version (2024-10-20)"}],"properties":[{"title":"time_limit","content":"1000 ms","spoiler":false},{"title":"mem_limit","content":"131072 kB","spoiler":false},{"title":"source","content":"2019 USACO February, Platinum","spoiler":true},{"title":"difficulty","content":"2","spoiler":true}],"weight":1,"submitTips":"contest.view.problem_submit_tip.out_of_contest_ancient","submitMethods":[false,true,false]},{"pid":4127731,"title":"Anul vechi","oj":"EOlymp","probNum":"11659","num":"E","enabledDescKeys":[355283444084330],"descBriefs":[{"key":355283444084330,"updateDate":"2024-10-19","version":1729347199000,"author":"rcpcadmin","authorKey":"user:578663","authorUserId":578663,"type":"user","lang":"ro","langDisplay":"Română","official":false,"mainOfficial":false,"publicVisible":true,"avatarUrl":"https://cn.cravatar.com/avatar/7a5c60026d3de55220fcbb78bad10737?d\u003dwavatar","remarks":"Forked from System Crawler\u0027s version (2024-10-19)"}],"properties":[{"title":"time_limit","content":"1000 ms","spoiler":false},{"title":"mem_limit","content":"262144 kB","spoiler":false},{"title":"difficulty","content":"0","spoiler":true}],"weight":1,"submitTips":"contest.view.problem_submit_tip.out_of_contest_ancient","submitMethods":[false,true,false]},{"pid":2664786,"title":"K-Subșir","oj":"EOlymp","probNum":"262","num":"F","enabledDescKeys":[355148806902352],"descBriefs":[{"key":355148806902352,"updateDate":"2024-10-20","version":1729397711000,"author":"rcpcadmin","authorKey":"user:578663","authorUserId":578663,"type":"user","lang":"ro","langDisplay":"Română","official":false,"mainOfficial":false,"publicVisible":true,"avatarUrl":"https://cn.cravatar.com/avatar/7a5c60026d3de55220fcbb78bad10737?d\u003dwavatar","remarks":"Forked from System Crawler\u0027s version (2024-10-20)"}],"properties":[{"title":"time_limit","content":"1000 ms","spoiler":false},{"title":"mem_limit","content":"125106 kB","spoiler":false},{"title":"difficulty","content":"1","spoiler":true}],"weight":1,"submitTips":"contest.view.problem_submit_tip.out_of_contest_ancient","submitMethods":[false,true,false]},{"pid":3187574,"title":"Permutare","oj":"EOlymp","probNum":"354","num":"G","enabledDescKeys":[355203368257263],"descBriefs":[{"key":355203368257263,"updateDate":"2024-10-20","version":1729398442000,"author":"rcpcadmin","authorKey":"user:578663","authorUserId":578663,"type":"user","lang":"ro","langDisplay":"Română","official":false,"mainOfficial":false,"publicVisible":true,"avatarUrl":"https://cn.cravatar.com/avatar/7a5c60026d3de55220fcbb78bad10737?d\u003dwavatar","remarks":"Translation for RCPC 2024"}],"properties":[{"title":"time_limit","content":"1000 ms","spoiler":false},{"title":"mem_limit","content":"131072 kB","spoiler":false},{"title":"source","content":"II этап Всеукраинской олимпиады школьников 2008-2009, г. Бердичев","spoiler":true},{"title":"difficulty","content":"1","spoiler":true}],"weight":1,"submitTips":"contest.view.problem_submit_tip.out_of_contest_ancient","submitMethods":[false,true,false]},{"pid":4127870,"title":"FTW","oj":"EOlymp","probNum":"6984","num":"H","enabledDescKeys":[355147836104148],"descBriefs":[{"key":355147836104148,"updateDate":"2024-10-20","version":1729374655000,"author":"rcpcadmin","authorKey":"user:578663","authorUserId":578663,"type":"user","lang":"ro","langDisplay":"Română","official":false,"mainOfficial":false,"publicVisible":true,"avatarUrl":"https://cn.cravatar.com/avatar/7a5c60026d3de55220fcbb78bad10737?d\u003dwavatar","remarks":"Forked from System Crawler\u0027s version (2024-10-20)"}],"properties":[{"title":"time_limit","content":"1000 ms","spoiler":false},{"title":"mem_limit","content":"125106 kB","spoiler":false},{"title":"source","content":"2012 North America - Pacific Northwest Region Programming Contest, November 3, Problem K","spoiler":true},{"title":"difficulty","content":"1","spoiler":true}],"weight":1,"submitTips":"contest.view.problem_submit_tip.out_of_contest_ancient","submitMethods":[false,true,false]},{"pid":4127869,"title":"Renovare","oj":"EOlymp","probNum":"2569","num":"I","enabledDescKeys":[355148670413877],"descBriefs":[{"key":355148670413877,"updateDate":"2024-10-20","version":1729398412000,"author":"rcpcadmin","authorKey":"user:578663","authorUserId":578663,"type":"user","lang":"ro","langDisplay":"Română","official":false,"mainOfficial":false,"publicVisible":true,"avatarUrl":"https://cn.cravatar.com/avatar/7a5c60026d3de55220fcbb78bad10737?d\u003dwavatar","remarks":"Forked from System Crawler\u0027s version (2024-10-20)"}],"properties":[{"title":"time_limit","content":"1000 ms","spoiler":false},{"title":"mem_limit","content":"65536 kB","spoiler":false},{"title":"source","content":"SEERC-2011","spoiler":true},{"title":"difficulty","content":"4","spoiler":true}],"weight":1,"submitTips":"contest.view.problem_submit_tip.out_of_contest_ancient","submitMethods":[false,true,false]},{"pid":4127852,"title":"Muzeu","oj":"EOlymp","probNum":"3978","num":"J","enabledDescKeys":[355196047264137],"descBriefs":[{"key":355196047264137,"updateDate":"2024-10-20","version":1729398260000,"author":"rcpcadmin","authorKey":"user:578663","authorUserId":578663,"type":"user","lang":"ro","langDisplay":"Română","official":false,"mainOfficial":false,"publicVisible":true,"avatarUrl":"https://cn.cravatar.com/avatar/7a5c60026d3de55220fcbb78bad10737?d\u003dwavatar","remarks":"Forked from System Crawler\u0027s version (2024-10-19)"}],"properties":[{"title":"time_limit","content":"1000 ms","spoiler":false},{"title":"mem_limit","content":"32768 kB","spoiler":false},{"title":"source","content":"The University of Chicago Invitational Programming Contest 2012 15 April 2012","spoiler":true},{"title":"difficulty","content":"4","spoiler":true}],"weight":1,"submitTips":"contest.view.problem_submit_tip.out_of_contest_ancient","submitMethods":[false,true,false]},{"pid":1941889,"title":"Antrenor","oj":"EOlymp","probNum":"227","num":"K","enabledDescKeys":[355177364355770],"descBriefs":[{"key":355177364355770,"updateDate":"2024-10-19","version":1729347256000,"author":"rcpcadmin","authorKey":"user:578663","authorUserId":578663,"type":"user","lang":"ro","langDisplay":"Română","official":false,"mainOfficial":false,"publicVisible":true,"avatarUrl":"https://cn.cravatar.com/avatar/7a5c60026d3de55220fcbb78bad10737?d\u003dwavatar","remarks":"Forked from System Crawler\u0027s version (2024-10-19)"}],"properties":[{"title":"time_limit","content":"1000 ms","spoiler":false},{"title":"mem_limit","content":"65536 kB","spoiler":false},{"title":"difficulty","content":"5","spoiler":true}],"weight":1,"submitTips":"contest.view.problem_submit_tip.out_of_contest_ancient","submitMethods":[false,true,false]},{"pid":4106446,"title":"Club","oj":"EOlymp","probNum":"6830","num":"L","enabledDescKeys":[355162607142164],"descBriefs":[{"key":355162607142164,"updateDate":"2024-10-20","version":1729398553000,"author":"rcpcadmin","authorKey":"user:578663","authorUserId":578663,"type":"user","lang":"ro","langDisplay":"Română","official":false,"mainOfficial":false,"publicVisible":true,"avatarUrl":"https://cn.cravatar.com/avatar/7a5c60026d3de55220fcbb78bad10737?d\u003dwavatar","remarks":"Forked from Juve45\u0027s version (2024-10-20)"}],"properties":[{"title":"time_limit","content":"1000 ms","spoiler":false},{"title":"mem_limit","content":"131072 kB","spoiler":false},{"title":"source","content":"2012 ACM NCPC, October 6","spoiler":true},{"title":"difficulty","content":"1","spoiler":true}],"weight":1,"submitTips":"contest.view.problem_submit_tip.out_of_contest_ancient","submitMethods":[false,true,false]},{"pid":3706417,"title":"K-Special","oj":"EOlymp","probNum":"6463","num":"M","enabledDescKeys":[355195298612396],"descBriefs":[{"key":355195298612396,"updateDate":"2024-10-20","version":1729398355000,"author":"rcpcadmin","authorKey":"user:578663","authorUserId":578663,"type":"user","lang":"ro","langDisplay":"Română","official":false,"mainOfficial":false,"publicVisible":true,"avatarUrl":"https://cn.cravatar.com/avatar/7a5c60026d3de55220fcbb78bad10737?d\u003dwavatar","remarks":"Forked from System Crawler\u0027s version (2024-10-20)"}],"properties":[{"title":"time_limit","content":"3000 ms","spoiler":false},{"title":"mem_limit","content":"524288 kB","spoiler":false},{"title":"difficulty","content":"5","spoiler":true}],"weight":1,"submitTips":"contest.view.problem_submit_tip.out_of_contest_ancient","submitMethods":[false,true,false]},{"pid":52792,"title":"Joc Norocos backup","oj":"UESTC","probNum":"890","num":"N","enabledDescKeys":[355667585289421],"descBriefs":[{"key":355667585289421,"updateDate":"2024-10-20","version":1729424191000,"author":"Juve45","authorKey":"user:119881","authorUserId":119881,"type":"user","lang":"ro","langDisplay":"Română","official":false,"mainOfficial":false,"publicVisible":true,"avatarUrl":"https://cn.cravatar.com/avatar/dd6800ad1c690b2fce31e3befb23daf9?d\u003didenticon","remarks":"Forked from System Crawler\u0027s version (2024-10-20)"}],"properties":[{"title":"time_limit","content":"999 ms","spoiler":false},{"title":"mem_limit","content":"65536 kB","spoiler":false},{"title":"source","content":"Northwestern European Regional Contest 2013","spoiler":true}],"weight":1,"submitTips":"contest.view.problem_submit_tip.out_of_contest_ancient","submitMethods":[true,false,false]}],"problemsHash":"d8715fb462ed96946a5ac8eaecf48878","privatePeerContestIds":[],"enableTimeMachine":true,"sumTime":true,"penalty":1200,"partialScore":false,"oneShot":false,"customizedWeight":false,"showPeers":false,"originVisible":true,"participantMode":0,"excludedFromRank":false,"participation":{"enabled":false,"canChange":false,"options":[]},"clonedFromId":0}</textarea>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="body-footer">
+    <div style="margin-bottom: 8px">
+        <a href="https://vjudge.net/cdn-cgi/l/email-protection#0a6379247f644a7b7b24696567" target="_blank">
+            <img src="https://vjudge.net/static/bundle/a7b7e5c7e94c918596f2.svg"/>
+        </a>
+        <img src="https://vjudge.net/static/bundle/fdbb90aaddd32a5ab4ad.png" class="qq" data-bs-toggle="popover" data-bs-placement="top"/>
+        <a href="https://weibo.com/u/5340553087" target="_blank">
+            <img src="https://vjudge.net/static/bundle/aae271671b3d18e15b40.svg"/>
+        </a>
+        <a href="https://space.bilibili.com/3056509/lists/3909505" target="_blank">
+            <img src="https://vjudge.net/static/bundle/ad1d62977bf56d0e0010.png"/>
+        </a>
+        <a href="https://t.me/joinchat/Erw7nRGwXN3iSCoKguVW3w" target="_blank">
+            <img src="https://vjudge.net/static/bundle/7182da66feaf3e99632a.svg"/>
+        </a>
+        <a href="https://www.facebook.com/virtualjudge/" target="_blank">
+            <img src="https://vjudge.net/static/bundle/c2687d1cf1f3e06984eb.svg"/>
+        </a>
+    </div>
+    <div id="footer-info">
+        All Copyright Reserved © 2010-2026<br/>
+        <span data-i18n="bottom.server_time"></span>: <span class="currentTimeTZ"></span>
+    </div>
+</div>
+
+
+<input name="systemVersion" type="hidden" value="1795318165192"/>
+<input name="gaId" type="hidden" value="G-374JLX1715"/>
+
+
+
+
+
+
+
+
+
+</body>
+</html>

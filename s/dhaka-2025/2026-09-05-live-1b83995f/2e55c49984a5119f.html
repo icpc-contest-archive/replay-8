@@ -1,0 +1,1819 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://icpc.bubt.edu.bd/environment.php">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICPC BUBT - Contest Environment -  ICPC Asia Dhaka Regional Contest
+        2025</title>
+
+    <!-- Tailwind CSS -->
+    
+    
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <style>
+        body {
+            font-family: "Inter", sans-serif;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #06b6d4 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .glass-effect {
+            backdrop-filter: blur(16px);
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        .nav-link {
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        /* Partner Logo Styles */
+        .partner-logo {
+            transition: all 0.3s ease;
+            filter: grayscale(20%);
+        }
+
+        .partner-logo:hover {
+            filter: grayscale(0%);
+            transform: scale(1.05);
+        }
+
+        /* Mobile Partner Logos */
+        .mobile-partner-logos {
+            display: none !important;
+        }
+
+        .mobile-partner-logos img {
+            transition: opacity 0.3s ease;
+        }
+
+        .mobile-partner-logos img:hover {
+            opacity: 1 !important;
+        }
+
+        /* Top Header Styles */
+        .top-header {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            border-bottom: 1px solid #e2e8f0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 60;
+            width: 100%;
+        }
+
+        .top-header-logo {
+            transition: all 0.3s ease;
+            filter: grayscale(30%);
+        }
+
+        .top-header-logo:hover {
+            filter: grayscale(0%);
+            transform: translateY(-2px);
+        }
+
+        /* Main Navigation Styles */
+        .main-nav {
+            position: fixed;
+            top: 46px;
+            left: 0;
+            right: 0;
+            z-index: 50;
+            width: 100%;
+        }
+
+        /* Adjust body padding for fixed navigation with top header */
+        body {
+            padding-top: 106px;
+            /* 46px top header + 60px nav height */
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding-top: 70px;
+                /* Slightly more padding for mobile nav */
+            }
+
+            .top-header {
+                display: none;
+                /* Hide top header on mobile to save space */
+            }
+
+            .main-nav {
+                top: 0 !important;
+                /* Reset nav position on mobile */
+                height: 70px;
+                /* Increase height for better mobile UX */
+            }
+
+            .main-nav .h-20 {
+                height: 70px;
+                /* Override height class */
+            }
+
+            /* Mobile logo adjustments */
+            .main-nav img {
+                height: 35px !important;
+                /* Smaller logos for mobile */
+            }
+
+            /* Mobile hamburger button */
+            #mobile-menu-btn {
+                padding: 8px;
+                border-radius: 6px;
+                background: rgba(99, 102, 241, 0.1);
+            }
+
+            #mobile-menu-btn:hover {
+                background: rgba(99, 102, 241, 0.2);
+            }
+
+            /* Mobile menu improvements */
+            #mobile-menu {
+                box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            }
+
+            .mobile-dropdown-content {
+                background: rgba(249, 250, 251, 0.8);
+                border-radius: 8px;
+                margin-top: 8px;
+                padding: 8px;
+            }
+
+            /* Better mobile text sizing */
+            .mobile-dropdown-btn {
+                font-size: 16px;
+                padding: 12px 0;
+            }
+
+            .mobile-partner-logos {
+                background: rgba(99, 102, 241, 0.05);
+                border-radius: 12px;
+                margin: 0 -8px;
+            }
+        }
+
+        /* Additional mobile-specific styles */
+        @media (max-width: 480px) {
+            .main-nav img {
+                height: 30px !important;
+                /* Even smaller for very small screens */
+            }
+
+            .main-nav .mr-2 {
+                margin-right: 8px !important;
+            }
+        }
+    </style>
+
+
+
+    <!-- Google tag (gtag.js) -->
+    
+    
+
+    <!-- Google Tag Manager -->
+    
+    <!-- End Google Tag Manager -->
+
+    <!-- Meta Pixel Code -->
+    
+    <noscript><img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=206904778335402&amp;ev=PageView&amp;noscript=1" /></noscript>
+    <!-- End Meta Pixel Code -->
+
+
+</head>
+
+<body class="bg-gray-50 overflow-x-hidden">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://icpc.bubt.edu.bd/environment.php">https://icpc.bubt.edu.bd/environment.php</a> (live crawl 2026-09-05; website copy, 135 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/dhaka-2025.html">dhaka-2025</a> &middot; <a href="https://web.archive.org/web/*/https://icpc.bubt.edu.bd/environment.php">wayback</a> &middot; <a href="https://icpc.bubt.edu.bd/environment.php">live</a></div>
+
+    <!-- Top Header with Partner Logos -->
+    <div class="top-header py-3">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between">
+                <!-- Left Side - Support Text -->
+                <div class="hidden md:flex items-center space-x-2">
+                    <i class="fas fa-handshake text-gray-600 text-sm"></i>
+                    <span class="text-gray-600 text-sm font-medium">Supported by</span>
+                </div>
+
+                <!-- Center - Partner Logos -->
+                <div class="flex items-center justify-center space-x-6 md:space-x-8 flex-1 md:flex-initial">
+                    <!-- Bangladesh Computer Council -->
+                    <div class="flex items-center">
+                        <img src="../../_assets/4e/4eeec61dc14630bfc660b39628cd2ef96856e67f21c7eee306c729cee8643744.png" alt="Bangladesh Computer Council"
+                            class="object-contain top-header-logo" style="height: 28px"
+                            onerror="this.style.display='none'" />
+                    </div>
+
+                    <!-- ICT Division -->
+                    <div class="flex items-center">
+                        <img src="../../_assets/14/14287bb42e1d9475790e1ebfeb687f1a72931d99d744538bfcd01ed0e970ecec.png" alt="ICT Division Bangladesh"
+                            class="object-contain top-header-logo" style="height: 28px"
+                            onerror="this.style.display='none'" />
+                    </div>
+
+                    <!-- Therap -->
+                    <div class="flex items-center">
+                        <img src="../../_assets/33/333a7f7bdcee428ee7a88293e22e86f0964f8d73ff116475bbd92dc42ec1e495.png" alt="Therap" class="object-contain top-header-logo"
+                            style="height: 24px" />
+                    </div>
+
+                    <!-- DSI -->
+                    <div class="flex items-center">
+                        <img src="../../_assets/43/43a420f1d7aee955476d568ccb62c1263f8e88b509cfaf366f5f46f53b5f798d.png" alt="DSI" class="object-contain top-header-logo"
+                            style="height: 24px" />
+                    </div>
+
+                    <!-- AIBL -->
+                    <div class="flex items-center">
+                        <img src="https://ibanking.aibl.com.bd/Content/images/aibl/aibl-logo-new.png" alt="AIBL"
+                            class="object-contain top-header-logo" style="height: 24px" />
+                    </div>
+
+                    <!-- Afreen-Enterprise -->
+                    <div class="flex items-center">
+                        <img src="../../_assets/99/991828718fad83d4b803deb25a34a7411bd9d448ac2fcf2799f3bf78740b6e26.png" alt="Afreen-Enterprise"
+                            class="object-contain top-header-logo" style="height: 24px" />
+                    </div>
+
+                    <!-- Aroma Tex -->
+                    <div class="flex items-center">
+                        <img src="../../_assets/ee/ee0fa8810571834a53267865ebb7e61b1fa24b81eb6798fca4adfeb55aca79ad.jpg" alt="Aroma Tex"
+                            class="object-contain top-header-logo" style="height: 24px" />
+                    </div>
+
+                    <!-- JoulesLab -->
+                    <div class="flex items-center">
+                        <img src="../../_assets/76/76012d1f4bfb40449895633db4fc1f2dcf970d8040a49557e135343ea8ef8acf.png" alt="JoulesLab"
+                            class="object-contain top-header-logo" style="height: 24px" />
+                    </div>
+
+
+
+                    <!-- JetBrains -->
+                    <div class="flex items-center">
+                        <img src="3e62cbab668e8c87.html" alt="JetBrains" class="object-contain top-header-logo"
+                            style="height: 24px"
+                            onerror="this.src="https://resources.jetbrains.com/storage/products/company/brand/logos/jetbrains.png"; this.onerror=null;" />
+                    </div>
+
+                    <!-- Huawei -->
+                    <div class="flex items-center">
+                        <img src="1f5126046110c5ca.html" alt="Huawei" class="object-contain top-header-logo"
+                            style="height: 24px"
+                            onerror="this.src="https://www.huawei.com/-/media/hcomponent-header/1.0.1.20250912174936/component/img/huawei_logo.png"; this.onerror=null;" />
+                    </div>
+                </div>
+
+                <!-- Right Side - Contest Info -->
+                <div class="hidden md:flex items-center space-x-2">
+                    <i class="fas fa-calendar-alt text-primary text-sm"></i>
+                    <span class="text-gray-600 text-sm font-medium">ICPC 2025</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-nav glass-effect bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20 md:h-20">
+                <div class="flex items-center space-x-3 md:space-x-6">
+                    <!-- Main Logos -->
+                    <div class="flex items-center justify-center">
+                        <a href="99de3a66c8ef5589.html" class="flex items-center justify-center">
+                            <img src="../../_assets/70/709e5dfa0fbc50ece18cf5daaa1b42d0b3a7e39cb259313c60a10b3fac550332.png" alt="BUBT Logo"
+                                class="object-fit-cover mr-2 md:mr-4" style="height: 35px;" />
+                            <img src="../../_assets/89/89714469aad83f1f183f989c7aef6a795c5db042f40aceedafd079e210b61112.png" alt="ICPC Logo" class="object-fit-cover"
+                                style="height: 35px;" />
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-2">
+                    <a href="99de3a66c8ef5589.html"
+                        class="active:text-white font-medium rounded px-4 py-2 hover:text-primary transition-colors ">
+                        Home
+                    </a>
+
+                    <!-- About Dropdown -->
+                    <div class="relative group">
+                        <button
+                            class="flex items-center text-gray-700 hover:text-primary font-medium transition-colors rounded px-4 py-2">
+                            About
+                            <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div
+                            class="  absolute top-full left-0 mt-2 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+                            <a href="f387167f0b7065cd.html"
+                                class="block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors rounded-t-lg">About
+                                ICPC</a>
+                            <a href="320443e7bea9a9ae.html"
+                                class="block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors">Host
+                                University</a>
+                            <a href="e5776ab8298e67d0.html"
+                                class="block hidden px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors">Previous
+                                Events</a>
+                            <a href="6ea9148b4ea90853.html"
+                                class="block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors">
+                                Sponsors
+                            </a>
+                        <a href="1293ee558b08cb0d.html"
+                                class="block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors  rounded-b-lg">
+                            Director's Report
+                        </a>
+                        </div>
+                    </div>
+
+                    <!-- Contest Dropdown -->
+                    <div class="relative group">
+                        <button
+                            class="flex items-center text-gray-700 hover:text-primary font-medium transition-colors rounded px-4 py-2">
+                            Contest
+                            <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div
+                            class="absolute top-full left-0 mt-2 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+                            <a href="7319cd9172cb7490.html"
+                                class="block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors rounded-t-lg">Contest
+                                Rules</a>
+                            <a href="15bda7a585f3cff3.html"
+                                class=" hidden block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors">Schedule</a>
+                            <a href="2e55c49984a5119f.html"
+                                class=" block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors">Environment</a>
+                            <a href="692b1bccc96673df.html"
+                                class=" block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors">Slot
+                                Distribution Rules</a>
+
+                            <a href="a8b6ed42409844cd.html"
+                                class=" block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors">
+                                Quota Allocation
+                            </a>
+
+                            <a href="615f9d99ddab89a3.html"
+                                class=" block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors">
+                                Preliminary Standings
+                            </a>
+
+                            <a href="28c91e95afcd1099.html"
+                                class=" block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors">
+                                Onsite Selected Teams
+                            </a>
+
+
+                            <a href="15bda7a585f3cff3.html"
+                                class=" block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors">Event Schedule</a>
+                                
+                            <a href="7c5c12b817685d6f.html"
+                                class=" block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors rounded-b-lg">
+                                Problem Set 
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Registration Dropdown -->
+                    <div class="relative group">
+                        <button
+                            class="flex items-center text-gray-700 hover:text-primary font-medium transition-colors rounded px-4 py-2">
+                            Registration
+                            <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div
+                            class=" absolute top-full left-0 mt-2 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+                            <!--<a href="69adaeca94fca0cc.html"
+                                class="block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors rounded-t-lg">Local
+                                Registration</a>
+                            <a href="69adaeca94fca0cc.html#international"
+                                class="block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors">International</a>-->
+                            <a href="a034f16fb40a0af0.html"
+                                class="block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors  rounded-t-lg">Payment
+                                Forms</a>
+                            <a href="d46bce7829adf8c8.html"
+                                class="block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors ">Preliminary
+                                Teams</a>
+                            <a href="536505675aff7d70.html"
+                                class="block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors">
+                                Onsite Teams
+                            </a>
+                            <a href="9a5a50a8c3a27ae9.html"
+                                class="block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors">
+                                Travel Grant Download
+                            </a>
+                            <a href="d15e29df04e272a2.html"
+                                class="block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors">
+                                Travel Grant List
+                            </a>
+                            <a href="29e32bd3516f98c8.html"
+                                class="block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors  rounded-b-lg">
+                                Confirmation Letter
+                            </a>
+
+
+                        </div>
+                    </div>
+
+                    <a href="bd3951e7a8143f96.html"
+                        class="text-gray-700 hover:text-primary font-medium transition-colors rounded px-4 py-2">
+                        Resources
+                    </a>
+
+                    <!-- Vote Dropdown -->
+                    <div class="relative group">
+                        <button
+                            class="flex items-center text-gray-700 hover:text-primary font-medium transition-colors rounded px-4 py-2">
+
+                            Vote
+                            <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div
+                            class="absolute top-full left-0 mt-2 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+                            <a href="153c10f1bd051915.html"
+                                class="block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors rounded-t-lg">
+                                Team Vote
+                            </a>
+                            <a href="02c970607b74c471.html"
+                                class="block px-4 py-3 text-gray-700 hover:bg-primary hover:text-white transition-colors rounded-b-lg">
+                                Leaderboard
+                            </a>
+                        </div>
+                    </div>
+
+                    <a href="f6a4e9d32fc99ca8.html"
+                        class="text-gray-700 hover:text-primary font-medium transition-colors rounded px-4 py-2">
+                        Contact
+                    </a>
+
+                    <a href="29e32bd3516f98c8.html"
+                        class="bg-gradient-to-r from-primary to-danger text-white px-6 py-2 rounded-full font-medium hover:shadow-lg transition-all">
+                        Confirmation Letter
+                    </a>
+
+                </div>
+
+                <button id="mobile-menu-btn"
+                    class="md:hidden text-primary hover:text-primary-600 p-2 rounded-lg bg-primary/10 hover:bg-primary/20 transition-all">
+                    <i class="fas fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white/95 backdrop-blur-lg border-t">
+            <div class="px-4 py-6 space-y-4">
+                <!-- Mobile Partner Logos -->
+                <div
+                    class="mobile-partner-logos flex items-center justify-center space-x-3 py-3 border-b border-gray-200 mb-4">
+                    <img src="../../_assets/4e/4eeec61dc14630bfc660b39628cd2ef96856e67f21c7eee306c729cee8643744.png" alt="Bangladesh Computer Council"
+                        class="object-contain opacity-70" style="height: 22px" onerror="this.style.display='none'" />
+                    <img src="../../_assets/14/14287bb42e1d9475790e1ebfeb687f1a72931d99d744538bfcd01ed0e970ecec.png" alt="ICT Division" class="object-contain opacity-70"
+                        style="height: 22px" onerror="this.style.display='none'" />
+                    <img src="3e62cbab668e8c87.html" alt="JetBrains" class="object-contain opacity-70"
+                        style="height: 18px"
+                        onerror="this.src="https://resources.jetbrains.com/storage/products/company/brand/logos/jetbrains.png"; this.onerror=null;" />
+                    <img src="1f5126046110c5ca.html" alt="Huawei" class="object-contain opacity-70"
+                        style="height: 18px"
+                        onerror="this.src="https://www.huawei.com/-/media/hcomponent-header/1.0.1.20250912174936/component/img/huawei_logo.png"; this.onerror=null;" />
+                </div>
+
+                <a href="343920b561489235.html" class="block text-primary font-medium">Home</a>
+
+                <!-- About Mobile Dropdown -->
+                <div class="mobile-dropdown">
+                    <button
+                        class="mobile-dropdown-btn flex items-center justify-between w-full text-gray-700 hover:text-primary font-medium">
+                        About
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="  mobile-dropdown-content hidden pl-4 space-y-2 mt-2">
+                        <a href="f387167f0b7065cd.html" class="block hidden text-gray-600 hover:text-primary">About ICPC</a>
+                        <a href="320443e7bea9a9ae.html" class="block text-gray-600 hover:text-primary">Host
+                            University</a>
+                        <a href="e5776ab8298e67d0.html" class="block hidden text-gray-600 hover:text-primary">Previous Events</a>
+                        
+                        <a href="f7b375550a63f6b0.html"
+                            class="block text-gray-600 hover:text-primary">
+                            Director's Report
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contest Mobile Dropdown -->
+                <div class="mobile-dropdown">
+                    <button
+                        class="mobile-dropdown-btn flex items-center justify-between w-full text-gray-700 hover:text-primary font-medium">
+                        Contest
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class=" hidden mobile-dropdown-content hidden pl-4 space-y-2 mt-2">
+                        <a href="7319cd9172cb7490.html"
+                            class="block text-gray-600 hover:text-primary">Contest
+                            Rules</a>
+                        <a href="2e55c49984a5119f.html"
+                            class="block text-gray-600 hover:text-primary">Environment</a>
+                        <a href="692b1bccc96673df.html"
+                            class="block text-gray-600 hover:text-primary">Slot
+                            Distribution Rules</a>
+
+                        <a href="a8b6ed42409844cd.html"
+                            class="block text-gray-600 hover:text-primary">Quota Allocation
+                        </a>
+
+                        <a href="615f9d99ddab89a3.html"
+                            class="block text-gray-600 hover:text-primary">Preliminary Standings
+                        </a>
+
+                        <a href="28c91e95afcd1099.html"
+                            class="block text-gray-600 hover:text-primary">Onsite Selected Teams
+                        </a>
+                        
+                        <a href="7c5c12b817685d6f.html"
+                            class="block text-gray-600 hover:text-primary">
+                            Problem Set 
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Registration Mobile Dropdown -->
+                <div class="mobile-dropdown">
+                    <button
+                        class="mobile-dropdown-btn flex items-center justify-between w-full text-gray-700 hover:text-primary font-medium">
+                        Registration
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="mobile-dropdown-content hidden pl-4 space-y-2 mt-2">
+
+                        <a href="a034f16fb40a0af0.html"
+                            class="block text-gray-600 hover:text-primary">Payment
+                            Forms</a>
+                        <a href="d46bce7829adf8c8.html"
+                            class="block text-gray-600 hover:text-primary">Preliminary
+                            Teams</a>
+                        <a href="536505675aff7d70.html"
+                            class="block text-gray-600 hover:text-primary">Onsite Teams
+                        </a>
+                        <a href="9a5a50a8c3a27ae9.html"
+                            class="block text-gray-600 hover:text-primary">Travel Grant Application
+                        </a>
+                        <a href="d15e29df04e272a2.html"
+                            class="block text-gray-600 hover:text-primary">Travel Grant List
+                        </a>
+                        <a href="29e32bd3516f98c8.html"
+                            class="block text-gray-600 hover:text-primary">Confirmation Letter
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Resources Mobile Dropdown -->
+
+                <a href="bd3951e7a8143f96.html" class=" block text-gray-700 hover:text-primary font-medium">Resources</a>
+                <a href="6ea9148b4ea90853.html" class=" block text-gray-700 hover:text-primary font-medium">Sponsors</a>
+
+                <!-- Vote Mobile Dropdown -->
+                <div class="mobile-dropdown">
+                    <button
+                        class="mobile-dropdown-btn flex items-center justify-between w-full text-gray-700 hover:text-primary font-medium">
+                        <span>Vote
+                        </span>
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="mobile-dropdown-content hidden pl-4 space-y-2 mt-2">
+                        <a href="153c10f1bd051915.html" class="block text-gray-600 hover:text-primary">
+                            Team Vote
+                        </a>
+                        <a href="02c970607b74c471.html" class="block text-gray-600 hover:text-primary">
+                            Leaderboard
+                        </a>
+                    </div>
+                </div>
+
+                <a href="f6a4e9d32fc99ca8.html" class="block text-gray-700 hover:text-primary font-medium">Contact</a>
+
+
+                <a href="29e32bd3516f98c8.html"
+                    class="bg-gradient-to-r from-primary to-danger text-white px-6 py-2 rounded-full font-medium hover:shadow-lg transition-all">
+                    Confirmation Letter
+                </a>
+            </div>
+        </div>
+    </nav><section class="pt-32 pb-20 bg-gradient-to-br from-primary via-secondary to-accent relative overflow-hidden">
+    <div class="absolute inset-0 bg-black/20"></div>
+    <div class="absolute inset-0" style="
+            background-image: url('https://icpc.bubt.edu.bd/icpc_web_banner_4k_bg2.jpg');
+            background-size: cover;
+            background-position: bottom;
+            background-repeat: no-repeat;
+            opacity: 0.3;
+        "></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center text-white">
+                        <div class="inline-flex items-center bg-white/20 backdrop-blur-sm rounded-full px-4 py-2 mb-6">
+                <i class="fas fa-desktop mr-2"></i>
+                <span class="text-sm font-medium">Technical Setup</span>
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                Contest <span class="text-warning">Environment</span>            </h1>
+
+                        <p class="text-xl md:text-2xl mb-8 text-white/90 max-w-4xl mx-auto leading-relaxed">
+                Professional development environment and technical setup for optimal performance in ICPC Asia Dhaka Regional Contest 2025            </p>
+                    </div>
+    </div>
+</section>
+
+<!-- Environment Overview Section -->
+<section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+        <div class="inline-flex items-center bg-primary/10 text-primary rounded-full px-4 py-2 mb-4">
+            <i class="fas fa-info-circle mr-2"></i>
+            <span class="text-sm font-medium">Professional Setup for Excellence</span>
+        </div>
+        <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            Environment <span class="gradient-text">Overview</span>        </h2>
+    </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                    The ICPC Asia Dhaka Regional Contest 2025 provides a standardized development environment running <strong>Ubuntu 22.04.5 LTS (Jammy Jellyfish)</strong>. Each team workstation is configured identically to ensure fairness and compatibility.
+                </p>
+                <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                    Teams will have access to multiple programming languages, compilers, editors, and IDEs. All software is pre-configured and ready to use, allowing you to focus entirely on problem-solving.
+                </p>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-gradient-to-br from-primary/10 to-secondary/10 p-6 rounded-xl">
+                        <i class="fab fa-ubuntu text-primary text-2xl mb-3"></i>
+                        <h4 class="font-semibold text-gray-900 mb-2">Ubuntu 22.04.5 LTS</h4>
+                        <p class="text-gray-600 text-sm">Stable Linux environment</p>
+                    </div>
+                    <div class="bg-gradient-to-br from-accent/10 to-success/10 p-6 rounded-xl">
+                        <i class="fas fa-tools text-accent text-2xl mb-3"></i>
+                        <h4 class="font-semibold text-gray-900 mb-2">Multiple Languages</h4>
+                        <p class="text-gray-600 text-sm">C, C++, Java, Python support</p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=2069&amp;q=80"
+                    alt="Contest Environment Overview" class="rounded-2xl shadow-xl">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Operating System Section -->
+<section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+        <div class="inline-flex items-center bg-primary/10 text-primary rounded-full px-4 py-2 mb-4">
+            <i class="fab fa-ubuntu mr-2"></i>
+            <span class="text-sm font-medium">Ubuntu Linux Environment</span>
+        </div>
+        <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            Operating <span class="gradient-text">System</span>        </h2>
+    </div>
+
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-white rounded-2xl shadow-lg p-8">
+                <div class="flex items-center mb-6">
+                    <div class="w-16 h-16 bg-gradient-to-r from-orange-500 to-red-600 rounded-2xl flex items-center justify-center mr-6">
+                        <i class="fab fa-ubuntu text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-bold text-gray-900">Ubuntu 22.04.5 LTS</h3>
+                        <p class="text-lg text-gray-600">Jammy Jellyfish</p>
+                    </div>
+                </div>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    All contest workstations run Ubuntu 22.04.5 LTS, providing a stable, secure, and well-supported Linux environment. This Long-Term Support release ensures reliability throughout the contest duration.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <i class="fas fa-shield-alt text-primary mb-2"></i>
+                        <div class="font-semibold text-gray-900">Stable LTS Release</div>
+                        <div class="text-sm text-gray-600">Long-term support</div>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <i class="fas fa-sync text-success mb-2"></i>
+                        <div class="font-semibold text-gray-900">Fully Updated</div>
+                        <div class="text-sm text-gray-600">Latest security patches</div>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <i class="fas fa-cogs text-accent mb-2"></i>
+                        <div class="font-semibold text-gray-900">Pre-configured</div>
+                        <div class="text-sm text-gray-600">Ready to use</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Compilers and Interpreters Section -->
+<section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+        <div class="inline-flex items-center bg-primary/10 text-primary rounded-full px-4 py-2 mb-4">
+            <i class="fas fa-cogs mr-2"></i>
+            <span class="text-sm font-medium">Multiple Language Support</span>
+        </div>
+        <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            Compilers & <span class="gradient-text">Interpreters</span>        </h2>
+    </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- C Compiler -->
+            <div class="bg-white rounded-2xl shadow-lg p-8 border-l-4 border-primary">
+                <div class="flex items-center mb-6">
+                    <div class="w-14 h-14 bg-gradient-to-r from-primary to-secondary rounded-xl flex items-center justify-center mr-4">
+                        <i class="fas fa-copyright text-white text-2xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900">C Language</h3>
+                    </div>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-700">Compiler</th>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-700">Version</th>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-700">Alias</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 font-mono text-primary">gcc-11</td>
+                                <td class="px-4 py-3">11.4.0</td>
+                                <td class="px-4 py-3"><code class="bg-gray-100 px-2 py-1 rounded">gcc, gcc-11</code></td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 font-mono text-primary">gcc-12</td>
+                                <td class="px-4 py-3">12.3.0</td>
+                                <td class="px-4 py-3"><code class="bg-gray-100 px-2 py-1 rounded">gcc-12</code></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- C++ Compiler -->
+            <div class="bg-white rounded-2xl shadow-lg p-8 border-l-4 border-blue-600">
+                <div class="flex items-center mb-6">
+                    <div class="w-14 h-14 bg-gradient-to-r from-blue-600 to-blue-400 rounded-xl flex items-center justify-center mr-4">
+                        <span class="text-white text-xl font-bold">C++</span>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900">C++ Language</h3>
+                    </div>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-700">Compiler</th>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-700">Version</th>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-700">Alias</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 font-mono text-blue-600">g++-12</td>
+                                <td class="px-4 py-3">12.3.0</td>
+                                <td class="px-4 py-3"><code class="bg-gray-100 px-2 py-1 rounded">g++</code></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Java -->
+            <div class="bg-white rounded-2xl shadow-lg p-8 border-l-4 border-accent">
+                <div class="flex items-center mb-6">
+                    <div class="w-14 h-14 bg-gradient-to-r from-accent to-orange-500 rounded-xl flex items-center justify-center mr-4">
+                        <i class="fab fa-java text-white text-2xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900">Java</h3>
+                    </div>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-700">Interpreter</th>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-700">Version</th>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-700">Alias</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 font-mono text-accent">openjdk17</td>
+                                <td class="px-4 py-3">17.0.x</td>
+                                <td class="px-4 py-3"><code class="bg-gray-100 px-2 py-1 rounded">java</code></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Python -->
+            <div class="bg-white rounded-2xl shadow-lg p-8 border-l-4 border-success">
+                <div class="flex items-center mb-6">
+                    <div class="w-14 h-14 bg-gradient-to-r from-success to-green-400 rounded-xl flex items-center justify-center mr-4">
+                        <i class="fab fa-python text-white text-2xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900">Python 3</h3>
+                    </div>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-700">Interpreter</th>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-700">Version</th>
+                                <th class="px-4 py-3 text-left font-semibold text-gray-700">Alias</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-4 py-3 font-mono text-success">python3.10</td>
+                                <td class="px-4 py-3">3.10.12</td>
+                                <td class="px-4 py-3"><code class="bg-gray-100 px-2 py-1 rounded">python3, python3.10</code></td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-3 font-mono text-success">python3.11</td>
+                                <td class="px-4 py-3">3.11.0rc1</td>
+                                <td class="px-4 py-3"><code class="bg-gray-100 px-2 py-1 rounded">python3.11</code></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Text Editors Section -->
+<section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+        <div class="inline-flex items-center bg-primary/10 text-primary rounded-full px-4 py-2 mb-4">
+            <i class="fas fa-edit mr-2"></i>
+            <span class="text-sm font-medium">Lightweight Editing Tools</span>
+        </div>
+        <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            Text <span class="gradient-text">Editors</span>        </h2>
+    </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Vim -->
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-gradient-to-r from-green-600 to-green-400 rounded-lg flex items-center justify-center mr-3">
+                        <i class="fas fa-terminal text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-900">VIM</h4>
+                        <p class="text-sm text-gray-600">Vi IMproved</p>
+                    </div>
+                </div>
+                <div class="space-y-2 text-sm">
+                    <div class="flex justify-between">
+                        <span class="text-gray-600">Version:</span>
+                        <span class="font-semibold">8.2</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-600">Alias:</span>
+                        <code class="bg-gray-100 px-2 py-1 rounded text-xs">vim</code>
+                    </div>
+                    <div class="mt-3 pt-3 border-t border-gray-200">
+                        <span class="text-xs text-gray-500">Custom .vimrc configured</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GNU Emacs -->
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-gradient-to-r from-purple-600 to-purple-400 rounded-lg flex items-center justify-center mr-3">
+                        <i class="fas fa-keyboard text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-900">GNU Emacs</h4>
+                        <p class="text-sm text-gray-600">Extensible Editor</p>
+                    </div>
+                </div>
+                <div class="space-y-2 text-sm">
+                    <div class="flex justify-between">
+                        <span class="text-gray-600">Version:</span>
+                        <span class="font-semibold">27.1</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-600">Alias:</span>
+                        <code class="bg-gray-100 px-2 py-1 rounded text-xs">emacs</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GNU nano -->
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-gradient-to-r from-blue-600 to-blue-400 rounded-lg flex items-center justify-center mr-3">
+                        <i class="fas fa-file-alt text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-900">GNU nano</h4>
+                        <p class="text-sm text-gray-600">Simple Editor</p>
+                    </div>
+                </div>
+                <div class="space-y-2 text-sm">
+                    <div class="flex justify-between">
+                        <span class="text-gray-600">Version:</span>
+                        <span class="font-semibold">6.2</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-600">Alias:</span>
+                        <code class="bg-gray-100 px-2 py-1 rounded text-xs">nano</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sublime Text -->
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-gradient-to-r from-orange-600 to-orange-400 rounded-lg flex items-center justify-center mr-3">
+                        <i class="fas fa-code text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-900">Sublime Text</h4>
+                        <p class="text-sm text-gray-600">Modern Editor</p>
+                    </div>
+                </div>
+                <div class="space-y-2 text-sm">
+                    <div class="flex justify-between">
+                        <span class="text-gray-600">Version:</span>
+                        <span class="font-semibold">4 (Build 4200)</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-600">Alias:</span>
+                        <code class="bg-gray-100 px-2 py-1 rounded text-xs">subl</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VS Code -->
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-lg flex items-center justify-center mr-3">
+                        <i class="fas fa-code text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-900">VS Code</h4>
+                        <p class="text-sm text-gray-600">Visual Studio Code</p>
+                    </div>
+                </div>
+                <div class="space-y-2 text-sm">
+                    <div class="flex justify-between">
+                        <span class="text-gray-600">Version:</span>
+                        <span class="font-semibold">1.106.3</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-600">Alias:</span>
+                        <code class="bg-gray-100 px-2 py-1 rounded text-xs">code</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- gedit -->
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-gradient-to-r from-red-600 to-red-400 rounded-lg flex items-center justify-center mr-3">
+                        <i class="fas fa-edit text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-900">gedit</h4>
+                        <p class="text-sm text-gray-600">GNOME Text Editor</p>
+                    </div>
+                </div>
+                <div class="space-y-2 text-sm">
+                    <div class="flex justify-between">
+                        <span class="text-gray-600">Version:</span>
+                        <span class="font-semibold">41.0</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-600">Alias:</span>
+                        <code class="bg-gray-100 px-2 py-1 rounded text-xs">gedit</code>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- IDEs Section -->
+<section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+        <div class="inline-flex items-center bg-primary/10 text-primary rounded-full px-4 py-2 mb-4">
+            <i class="fas fa-laptop-code mr-2"></i>
+            <span class="text-sm font-medium">Full-Featured IDEs</span>
+        </div>
+        <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            Integrated Development <span class="gradient-text">Environments</span>        </h2>
+    </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Code::Blocks -->
+            <div class="bg-white rounded-2xl shadow-lg p-8 border-t-4 border-primary card-hover">
+                <div class="w-16 h-16 bg-gradient-to-r from-primary to-secondary rounded-2xl flex items-center justify-center mb-6 mx-auto">
+                    <i class="fas fa-cubes text-white text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-2 text-center">Code::Blocks</h3>
+                <p class="text-gray-600 mb-4 text-center">C/C++ IDE</p>
+                <div class="space-y-3">
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <div class="text-sm text-gray-600">Version</div>
+                        <div class="font-semibold text-gray-900">20.03</div>
+                    </div>
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <div class="text-sm text-gray-600">Alias</div>
+                        <code class="bg-gray-100 px-2 py-1 rounded text-xs">codeblocks</code>
+                    </div>
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <div class="text-sm text-gray-600">Includes</div>
+                        <div class="text-xs text-gray-700">contrib, common plugins</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Geany -->
+            <div class="bg-white rounded-2xl shadow-lg p-8 border-t-4 border-purple-600 card-hover">
+                <div class="w-16 h-16 bg-gradient-to-r from-purple-600 to-purple-400 rounded-2xl flex items-center justify-center mb-6 mx-auto">
+                    <i class="fas fa-feather-alt text-white text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-2 text-center">Geany</h3>
+                <p class="text-gray-600 mb-4 text-center">Lightweight IDE</p>
+                <div class="space-y-3">
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <div class="text-sm text-gray-600">Version</div>
+                        <div class="font-semibold text-gray-900">1.38</div>
+                    </div>
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <div class="text-sm text-gray-600">Alias</div>
+                        <code class="bg-gray-100 px-2 py-1 rounded text-xs">geany</code>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PyCharm -->
+            <div class="bg-white rounded-2xl shadow-lg p-8 border-t-4 border-success card-hover">
+                <div class="w-16 h-16 bg-gradient-to-r from-success to-green-400 rounded-2xl flex items-center justify-center mb-6 mx-auto">
+                    <i class="fab fa-python text-white text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-2 text-center">PyCharm</h3>
+                <p class="text-gray-600 mb-4 text-center">Python IDE</p>
+                <div class="space-y-3">
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <div class="text-sm text-gray-600">Version</div>
+                        <div class="font-semibold text-gray-900">2025.2.4</div>
+                    </div>
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <div class="text-sm text-gray-600">Edition</div>
+                        <div class="text-xs text-gray-700">Community Edition</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- IntelliJ IDEA -->
+            <div class="bg-white rounded-2xl shadow-lg p-8 border-t-4 border-accent card-hover">
+                <div class="w-16 h-16 bg-gradient-to-r from-accent to-orange-500 rounded-2xl flex items-center justify-center mb-6 mx-auto">
+                    <i class="fab fa-java text-white text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-2 text-center">IntelliJ IDEA</h3>
+                <p class="text-gray-600 mb-4 text-center">Java IDE</p>
+                <div class="space-y-3">
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <div class="text-sm text-gray-600">Version</div>
+                        <div class="font-semibold text-gray-900">2025.2.5</div>
+                    </div>
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <div class="text-sm text-gray-600">Edition</div>
+                        <div class="text-xs text-gray-700">Community Edition</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Eclipse -->
+            <div class="bg-white rounded-2xl shadow-lg p-8 border-t-4 border-indigo-600 card-hover">
+                <div class="w-16 h-16 bg-gradient-to-r from-indigo-600 to-indigo-400 rounded-2xl flex items-center justify-center mb-6 mx-auto">
+                    <i class="fas fa-eclipse text-white text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-2 text-center">Eclipse</h3>
+                <p class="text-gray-600 mb-4 text-center">Multi-Language IDE</p>
+                <div class="space-y-3">
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <div class="text-sm text-gray-600">Version</div>
+                        <div class="font-semibold text-gray-900">2025-09</div>
+                    </div>
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <div class="text-sm text-gray-600">Support</div>
+                        <div class="text-xs text-gray-700">Java, C/C++, Python</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- VIM Configuration Section -->
+<section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+        <div class="inline-flex items-center bg-primary/10 text-primary rounded-full px-4 py-2 mb-4">
+            <i class="fas fa-terminal mr-2"></i>
+            <span class="text-sm font-medium">Detailed Features and Settings</span>
+        </div>
+        <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            VIM <span class="gradient-text">Configuration</span>        </h2>
+    </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <!-- VIM Features -->
+            <div>
+                <h3 class="text-3xl font-bold text-gray-900 mb-6">VIM Features</h3>
+                <p class="text-lg text-gray-600 mb-6">
+                    Huge version with GTK3 GUI. All essential features included for competitive programming.
+                </p>
+                <div class="bg-white rounded-xl shadow-lg p-6">
+                    <h4 class="text-xl font-bold text-gray-900 mb-4">Included Features (+)</h4>
+                    <div class="grid grid-cols-2 gap-3 text-sm font-mono">
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">acl</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">arabic</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">autocmd</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">autochdir</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">balloon_eval</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">browse</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">builtin_terms</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">byte_offset</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">channel</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">cindent</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">clientserver</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">clipboard</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">cmdline_compl</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">cmdline_hist</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">cmdline_info</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">comments</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">conceal</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">cryptv</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">cscope</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">cursorbind</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">cursorshape</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">dialog_con_gui</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">diff</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">digraphs</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">dnd</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">emacs_tags</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">eval</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">ex_extra</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">extra_search</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">file_in_path</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">find_in_path</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">float</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">folding</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">fork()</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">gettext</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">iconv</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">insert_expand</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">ipv6</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">job</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">jumplist</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">keymap</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">lambda</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">langmap</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">libcall</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">linebreak</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">lispindent</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">listcmds</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">localmap</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">lua</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">menu</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">mksession</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">modify_fname</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">mouse</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">multi_byte</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">multi_lang</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">netbeans_intg</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">packages</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">path_extra</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">perl</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">persistent_undo</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">popupwin</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">postscript</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">printer</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">profile</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">python3</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">quickfix</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">reltime</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">rightleft</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">ruby</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">scrollbind</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">signs</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">smartindent</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">sodium</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">sound</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">spell</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">startuptime</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">statusline</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">syntax</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">tag_binary</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">tcl</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">termguicolors</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">terminal</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">terminfo</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">termresponse</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">textobjects</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">textprop</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">timers</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">title</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">toolbar</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">user_commands</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">vartabs</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">vertsplit</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">vim9script</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">viminfo</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">virtualedit</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">visual</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">visualextra</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">vreplace</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">wildignore</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">wildmenu</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">windows</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">writebackup</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">X11</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">xim</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">xpm</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">xsmp_interact</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-success text-xs"></i>
+                            <span class="text-gray-700">xterm_clipboard</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- .vimrc Configuration -->
+            <div>
+                <h3 class="text-3xl font-bold text-gray-900 mb-6">.vimrc Configuration</h3>
+                <p class="text-lg text-gray-600 mb-6">
+                    Pre-configured .vimrc file with optimized settings for competitive programming.
+                </p>
+                <div class="bg-gray-900 rounded-xl shadow-lg p-6 overflow-x-auto">
+                    <pre class="text-sm text-green-400 font-mono leading-relaxed"><code>" {{{ view/edit options
+syntax on
+set termguicolors                      " use full 24-bit color
+set number                             " show line numbers
+set autoindent                         " automatic indent
+set foldmethod=syntax                  " syntax based folding
+set nofoldenable                       " don't open file in folds
+set cursorline                         " highlight the line under cursor
+set laststatus=2                       " show status bar
+set linebreak                          " don't break words
+set scrolloff=5                        " let 5 lines after cursor
+set showcmd                            " show commands
+set wildmenu                           " display all matching files
+                                       " when we tab-complete
+set tabstop=4                          " tab size in columns
+set shiftwidth=4                       " indentation size
+set noexpandtab                        " don't insert spaces, default
+set backspace=indent,eol,start         " get backspace to work on
+                                       " these situations
+" }}}</code></pre>
+                </div>
+
+                <div class="mt-6 space-y-4">
+                    <h4 class="text-xl font-bold text-gray-900">Key Settings Explained</h4>
+                    <div class="space-y-3">
+                        <div class="bg-white rounded-lg p-4 shadow">
+                            <div class="flex items-start">
+                                <i class="fas fa-arrow-right text-primary mt-1 mr-3"></i>
+                                <div>
+                                    <strong class="text-gray-900">syntax on:</strong>
+                                    <span class="text-gray-600"> Enables syntax highlighting for better code readability</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-lg p-4 shadow">
+                            <div class="flex items-start">
+                                <i class="fas fa-arrow-right text-primary mt-1 mr-3"></i>
+                                <div>
+                                    <strong class="text-gray-900">set number:</strong>
+                                    <span class="text-gray-600"> Shows line numbers for easy navigation</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-lg p-4 shadow">
+                            <div class="flex items-start">
+                                <i class="fas fa-arrow-right text-primary mt-1 mr-3"></i>
+                                <div>
+                                    <strong class="text-gray-900">set autoindent:</strong>
+                                    <span class="text-gray-600"> Automatically indents new lines to match previous line</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-lg p-4 shadow">
+                            <div class="flex items-start">
+                                <i class="fas fa-arrow-right text-primary mt-1 mr-3"></i>
+                                <div>
+                                    <strong class="text-gray-900">set cursorline:</strong>
+                                    <span class="text-gray-600"> Highlights the current line for better focus</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-lg p-4 shadow">
+                            <div class="flex items-start">
+                                <i class="fas fa-arrow-right text-primary mt-1 mr-3"></i>
+                                <div>
+                                    <strong class="text-gray-900">set tabstop=4:</strong>
+                                    <span class="text-gray-600"> Sets tab width to 4 spaces (standard for competitive programming)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-lg p-4 shadow">
+                            <div class="flex items-start">
+                                <i class="fas fa-arrow-right text-primary mt-1 mr-3"></i>
+                                <div>
+                                    <strong class="text-gray-900">set wildmenu:</strong>
+                                    <span class="text-gray-600"> Enhanced command-line completion with visual menu</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div
+                            class="w-10 h-10 bg-gradient-to-r from-primary to-secondary rounded-lg flex items-center justify-center">
+                            <i class="fas fa-code text-white"></i>
+                        </div>
+                        <span class="text-2xl font-bold gradient-text">ICPC BUBT</span>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        Empowering the next generation of programmers through competitive programming excellence and
+                        innovation.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="343920b561489235.html" class="text-gray-400 hover:text-primary transition-colors">Home</a></li>
+                        <li><a href="f387167f0b7065cd.html" class="text-gray-400 hover:text-primary transition-colors">About</a>
+                        </li>
+                        <li><a href="2859fbd684c34825.html" class="text-gray-400 hover:text-primary transition-colors">Contest</a>
+                        </li>
+                        <li><a href="bd3951e7a8143f96.html"
+                                class="text-gray-400 hover:text-primary transition-colors">Resources</a></li>
+                        <li><a href="e5776ab8298e67d0.html" class="text-gray-400 hover:text-primary transition-colors">Gallery</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Resources</h3>
+                    <ul class="space-y-3">
+                        <li><a href="2859fbd684c34825.html" class="text-gray-400 hover:text-primary transition-colors">Contest
+                                Rules</a></li>
+                        <li><a href="bd3951e7a8143f96.html" class="text-gray-400 hover:text-primary transition-colors">Practice
+                                Problems</a></li>
+                        <li><a href="bd3951e7a8143f96.html#faq"
+                                class="text-gray-400 hover:text-primary transition-colors">FAQ</a></li>
+                        <li><a href="bd3951e7a8143f96.html#tutorials"
+                                class="text-gray-400 hover:text-primary transition-colors">Tutorials</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Discord Community</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Newsletter</h3>
+                    <p class="text-gray-400 mb-4">
+                        Stay updated with contest announcements and programming tips.
+                    </p>
+                    <form class="flex" id="newsletter-form">
+                        <input type="email" placeholder="Your email" required
+                            class="flex-1 px-4 py-2 bg-white/10 border border-white/20 rounded-l-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary">
+                        <button type="submit"
+                            class="bg-gradient-to-r from-primary to-secondary px-6 py-2 rounded-r-lg hover:shadow-lg transition-all">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2026 ICPC BUBT. All rights reserved. | Organized by Bangladesh University of
+                    Business and Technology
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Common Scripts -->
+    
+    </body>
+
+    </html>

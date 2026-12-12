@@ -1,0 +1,125 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html>
+
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="http://socalcontest.org/current/prev_probs/revcal.htm">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+<meta http-equiv="Content-Type"
+content="text/html; charset=utf-8">
+<meta name="GENERATOR" content="Microsoft FrontPage 2.0">
+<title></title>
+</head>
+
+<body>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="http://socalcontest.org/current/prev_probs/revcal.htm">http://socalcontest.org/current/prev_probs/revcal.htm (2022-12-09 20:39)</a> (Wayback snapshot 2022-12-09 20:39; website copy, 18 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/socal-2023.html">socal-2023</a> &middot; <a href="https://web.archive.org/web/20221209203906/http://socalcontest.org/current/prev_probs/revcal.htm">wayback</a> &middot; <a href="http://socalcontest.org/current/prev_probs/revcal.htm">live</a></div>
+
+
+<p align="center"><i>Southern California Regional of the ACM
+International Collegiate Programming Contest</i></p>
+
+<hr>
+
+<h1 align="center"><i>PREVIOUS CONTEST PROBLEM</i></h1>
+
+<hr>
+
+<p><font size="5"><strong>Revolutionary Calendar</strong></font></p>
+
+<p align="left">The secret Swamp County Revolutionary Council
+subcommittee on The Calendar has finally, after more than 20
+years, agreed on the calendar system which will be used after the
+revolution. Your team's job is to prepare the Council-blessed
+subroutine to calculate the number of days between any two dates
+in the new system. Rather than have negative or Before Revolution
+dates, the old Gregorian calendar will remain in use for
+pre-revolutionary dates. Since the Revolution has not yet
+occurred, and the day it does will be the first day of the new
+year, you will not have to deal with any old dates for now.</p>
+
+<p>The year has 13 months of 28 days, a 1 day month for the end
+of year holiday, and an extra 1 day leap year month added between
+the end of year month and the first day of the next year when
+necessary.</p>
+
+<p>The 28 day months, in order, are: Alligator, Bog, Crayfish,
+Damp, Eel, Fen, Gumbo, Hurricane, Inundation, Jaguar, Kudzu,
+Lake, and Marsh. The days of these months are numbered 0 through
+27. The day and month are cycled <em>simultaneously,</em> similar
+to the Mayan tzolkin calendar. The first day of the year is
+0-Alligator, followed by 1-Bog, 2-Crayfish, ..., 12-Marsh,
+13-Alligator, and so on. Since there are 13 of these months, and
+13 is prime, all combinations of days and months are used in 13
+· 28 = 364 days.</p>
+
+<p>The end of year month, Newt, has only 1 day: 0.</p>
+
+<p>There are 683 leap years in a 2820 year cycle, somewhat like
+the modern Persian calendar. Year <em>y</em> will be a leap year
+if ((683 · <em>y</em>) mod 2820) &lt; 683. Year 0 will be a leap
+year, as will years 5, 9, 13, 17, and so on. There are 3 or 4
+standard years between each leap year. Using this method for leap
+years will result in an error of 1 day in 2.39 million years.
+While a Y2.39M committee is being formed to address this problem,
+just ignore it for now.</p>
+
+<p>The leap year month is Overflow, the day number is in the
+range 0-682 with the first leap year in a 2820 year cycle being
+0-Overflow and the last being 682-Overflow. For example,
+0-Overflow-0, 1-Overflow-5, 2-Overflow-9, 0-Overflow-2820 are
+valid dates, 3-Overflow-2829 is not.</p>
+
+<p>The input consists of a series of lines ended by end-of-file.
+Each line consists of a pair of dates in the form <em>day-month-year,</em>
+with <em>day</em> being at most 3 decimal digits, <em>month</em>
+being an alphabetic string of at most 10 characters, and <em>year</em>
+being in the range 0-1999999. The dates of a pair will be
+separated by one or more spaces or tabs. Accept <em>month</em> if
+it is any unique initial substring of a valid month name ignoring
+case.</p>
+
+<p>For each test case print the date difference between the dates
+of the pair. The date difference is the number of days that need
+to be added to the earlier date to reach the later date. The date
+difference between <em>today</em> and <em>today</em> is 0,
+between <em>today</em> and <em>tomorrow</em> is 1.</p>
+
+<p>If either date of the pair is illegal print the official
+Revolutionary Council Provisional Error Message: &quot;eh?&quot;.</p>
+
+<p>Print the output for each test case on a separate line
+starting in the first column.</p>
+
+<p>&nbsp;</p>
+
+<p align="center"><em>Sample Input</em></p>
+
+<p><font face="Courier">0-Alli-0 2-Overflow-2829<br>
+0-alli-0 3-Over-2829<br>
+0-a-0 0-newt-1999999<br>
+0-alligator-1997 28-bog-2000<br>
+16-jaguar-1054284 16-gum-19973<br>
+23-damp-394304 0-newt-590355<br>
+43-over-1948798 20-mar-1058036</font></p>
+
+<p>&nbsp;</p>
+
+<p align="center"><em>Sample Output</em></p>
+
+<p><font face="Courier">1033635<br>
+eh?<br>
+730484396<br>
+eh?<br>
+377773883<br>
+71606355<br>
+325343964</font></p>
+
+<p><font face="Courier"></font>&nbsp;</p>
+<p>&nbsp;</p>
+<P>
+<BR><HR>
+Copyright &#169; 1995 ACM Southern California Regional Programming Contest
+</body>
+</html>

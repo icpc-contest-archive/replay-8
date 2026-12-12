@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Warstwa_1" data-name="Warstwa 1" xmlns="http://www.w3.org/2000/svg" width="14.64" height="18" viewBox="0 0 14.64 18">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e94e1b;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <path id="path848" class="cls-1" d="m7.32,0C3.3-.02.02,3.22,0,7.24v.26c0,2.91,2.24,6.34,6.71,10.27.35.31.87.31,1.22,0,4.46-3.94,6.71-7.36,6.71-10.27C14.76,3.48,11.61.12,7.59,0h-.27Zm0,9.15c-1.01,0-1.83-.82-1.83-1.83s.82-1.83,1.83-1.83,1.83.82,1.83,1.83h0c0,1.01-.82,1.82-1.83,1.83Z"/>
+</svg>

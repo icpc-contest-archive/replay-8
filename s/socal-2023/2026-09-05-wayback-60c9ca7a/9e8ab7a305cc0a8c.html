@@ -1,0 +1,136 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html>
+
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="http://socalcontest.org/current/prev_probs/fonebook.htm">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+<meta http-equiv="Content-Type"
+content="text/html; charset=utf-8">
+<meta name="GENERATOR" content="Microsoft FrontPage 2.0">
+<title></title>
+</head>
+
+<body>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="http://socalcontest.org/current/prev_probs/fonebook.htm">http://socalcontest.org/current/prev_probs/fonebook.htm (2022-12-09 19:16)</a> (Wayback snapshot 2022-12-09 19:16; website copy, 23 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/socal-2023.html">socal-2023</a> &middot; <a href="https://web.archive.org/web/20221209191631/http://socalcontest.org/current/prev_probs/fonebook.htm">wayback</a> &middot; <a href="http://socalcontest.org/current/prev_probs/fonebook.htm">live</a></div>
+
+
+<p align="center"><i>Southern California Regional of the ACM
+International Collegiate Programming Contest</i></p>
+
+<hr>
+
+<h1 align="center"><i>PREVIOUS CONTEST PROBLEM</i></h1>
+
+<hr>
+
+<p><font size="5"><strong>Telephone Directory Alphabetization</strong></font></p>
+
+<p>Based on its success in contracting previous software
+development efforts to programming contest teams, the String
+&amp; Tin Can (S&amp;TC) Telephone Company has now decided to
+produce its telephone directories internally. Your team has been
+hired to develop a program that will take subscriber names and
+telephone numbers and alphabetize them into a list for printing.</p>
+
+<p>Telephone directories have traditionally used special
+conventions for alphabetization, and S&amp;TC wants your program
+to use these conventions. Each subscriber listing consists of one
+or more &quot;words,'' where each word is separated from the
+others by spaces or non-alphanumeric characters. Directories only
+use the letters A through Z for sorting, ignoring case.
+Therefore, names that include words comprised of digits or
+capital letters require special processing.</p>
+
+<p>A listing may contain a word that is a decimal number.
+Listings with numbers in them appear in the alphabetized list in
+the same location they would if the numbers were spelled out in
+English. For example, &quot;50 Star Company'' might appear just
+before &quot;Fifty Star Vending'' in the list. Numbers are
+permitted to be in the range 0-999,999,999. Letters and digits
+will not appear together in the same word.</p>
+
+<p>All special (non-alphanumeric) characters are to be treated as
+spaces. &quot;Penny-Wise Corporation'' would appear after
+&quot;Penny Saver,'' but before &quot;Pennypinching Company.''
+Multiple spaces or non-alphanumeric characters are treated as a
+single space when sorting. Special characters will not appear at
+the beginning of a listing.</p>
+
+<p>Words that are comprised of all capital letters are assumed to
+be initials or acronyms, and are treated as if spaces appeared
+between each letter. Hence, &quot;KAT Shop'' would appear at the
+beginning of the K listings, before &quot;K-B Enterprises'' and
+&quot;K Warehouse''. </p>
+
+<p>Input to your program will be a list of subscribers, one per
+line. The first seven digits will be the telephone number, and
+the rest of the line will be the name of the subscriber as it is
+to appear in the telephone directory. Your program is to
+alphabetically sort the subscriber names according to the rules
+above and print the listing in order. Each line should contain
+the subscriber name as it appeared in the input in the first 52
+positions, left justified and space filled, followed by the seven
+digit telephone number (including a space between the third and
+fourth digits) in columns 56 through 63. The telephone number is
+to be immediately followed by the end of line.</p>
+
+<p>Your program need not handle more than 1,000 subscribers-none
+of the towns S&amp;TC serves in Swamp County have populations
+larger than that.</p>
+
+<p>&nbsp;</p>
+
+<p align="center"><em>Sample Input</em></p>
+
+<p><font face="Courier">8936251KAT Shop<br>
+7362812Penny Saver, Inc.<br>
+7251887Kate's Company<br>
+8372974Fine Foods<br>
+9273664Five Star Vending<br>
+3523984K-B Enterprises<br>
+723621899 Cents Only Store</font></p>
+
+<p><font face="Courier"></font>&nbsp;</p>
+
+<p align="center"><em>Sample Output</em></p>
+
+<table border="0" cellpadding="0" cellspacing="1" width="690">
+    <tr>
+        <td><font face="Courier">Fine Foods </font></td>
+        <td><font face="Courier">837 2974</font></td>
+    </tr>
+    <tr>
+        <td><font face="Courier">Five Star Vending </font></td>
+        <td><font face="Courier">927 3664</font></td>
+    </tr>
+    <tr>
+        <td><font face="Courier">KAT Shop </font></td>
+        <td><font face="Courier">893 6251</font></td>
+    </tr>
+    <tr>
+        <td><font face="Courier">K-B Enterprises </font></td>
+        <td><font face="Courier">352 3984</font></td>
+    </tr>
+    <tr>
+        <td><font face="Courier">Kate's Company </font></td>
+        <td><font face="Courier">725 1887</font></td>
+    </tr>
+    <tr>
+        <td><font face="Courier">99 Cents Only Store </font></td>
+        <td><font face="Courier">723 6218</font></td>
+    </tr>
+    <tr>
+        <td><font face="Courier">Penny Saver, Inc. </font></td>
+        <td><font face="Courier">736 2812</font></td>
+    </tr>
+</table>
+
+<p>&nbsp;</p>
+<P>
+<BR><HR>
+Copyright &#169; 1995 ACM Southern California Regional Programming Contest
+</body>
+</html>

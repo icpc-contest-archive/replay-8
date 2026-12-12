@@ -1,0 +1,92 @@
+<html><HEAD>
+<meta charset="utf-8">
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="http://socalcontest.org/current/prev_probs/WdTrfm.html">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+<TITLE>Word Transformation</TITLE>
+</HEAD>
+<BODY>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="http://socalcontest.org/current/prev_probs/WdTrfm.html">http://socalcontest.org/current/prev_probs/WdTrfm.html (2024-08-11 22:11)</a> (Wayback snapshot 2024-08-11 22:11; website copy, 23 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/socal-2023.html">socal-2023</a> &middot; <a href="https://web.archive.org/web/20240811221157/http://socalcontest.org/current/prev_probs/WdTrfm.html">wayback</a> &middot; <a href="http://socalcontest.org/current/prev_probs/WdTrfm.html">live</a></div>
+
+<I><center>Southern California Regional of the ACM International Collegiate Programming Contest</I></center><HR>
+
+<H1 align=center><i> PREVIOUS CONTEST 
+PROBLEM</i></H1>
+<HR>
+
+<H2> Word Transformation </H2>
+<P>
+A common word puzzle found in many newspapers and magazines is the <i> word
+transformation.</i>  By taking a starting word and successively altering a single
+letter to make a new word, one can build a sequence of words which changes the
+original word to a given end word.  For instance, the word ``spice'' can be
+transformed in four steps to the word ``stock'' according to the following
+sequence:   <i> spice, slice, slick, stick, stock.</i>  Each successive
+word differs from the previous word in only a single character position while
+the word length remains the same.
+<P>
+Given a dictionary of words from which to make transformations, plus a list of
+starting and ending words, your team is to write a program to determine the
+number of steps in the shortest possible transformation.
+<P>
+The input will be a single file in two sections.  The first section will be
+the dictionary of available words with one word per line, terminated by a line
+containing an asterisk (*) rather than a word. There can be up to 200 words in
+the dictionary; all words will be alphabetic and in lower case, and no word
+will be longer than ten characters.  Words can appear in the dictionary in any
+order. 
+<P>
+Following the dictionary are pairs of words, one pair per line, with the words
+in the pair separated by a single space.  These pairs represent the starting
+and ending words in a transformation.  The pairs are terminated by the
+end-of-file.  All pairs are guaranteed to have a transformation using the
+dictionary given.  The starting and ending words will appear in the
+dictionary.
+<P>
+The output should contain one line per word pair, and must include the
+starting word, the ending word, and the number of steps in the shortest
+possible transformation, separated by single spaces.
+<P>
+(For those people who listen to <A HREF="https://web.archive.org/web/20240811221157/http://www.npr.org/faq.html">National Public Radio (NPR)</A>, the Sunday
+morning broadcast <i> Weekend Edition, Sunday</i> usually has a word puzzle for
+the listening audience.  Occasionally the puzzle is a transformation.  NPR
+allows the submission of puzzle answers via e-mail, to the address
+<A HREF="mailto:wesun@npr.org">wesun@npr.org</A>.  You can use this code to generate solutions to the
+transformation puzzles and possibly get a chance to be on the air for the live
+puzzle round.)
+<P>
+<H3> Sample Input</H3>
+<PRE>
+dip
+lip
+mad
+map
+maple
+may
+pad
+pip
+pod
+pop
+sap
+sip
+slice
+slick
+spice
+stick
+stock
+*
+spice stock
+may pod
+</PRE>
+<H3> Sample Output</H3>
+<PRE>
+spice stock 4
+may pod 3
+</PRE>
+<P>
+<BR> <HR>
+Copyright &#169; 1995 ACM Southern California Regional Programming Contest
+</BODY>
+</html>

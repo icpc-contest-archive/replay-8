@@ -1,0 +1,109 @@
+<html><HEAD>
+<meta charset="utf-8">
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="http://socalcontest.org/current/prev_probs/roofs.html">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+<TITLE>Swamp County Roofs</TITLE>
+</HEAD>
+<BODY>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="http://socalcontest.org/current/prev_probs/roofs.html">http://socalcontest.org/current/prev_probs/roofs.html (2022-12-09 19:46)</a> (Wayback snapshot 2022-12-09 19:46; website copy, 23 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/socal-2023.html">socal-2023</a> &middot; <a href="https://web.archive.org/web/20221209194657/http://socalcontest.org/current/prev_probs/roofs.html">wayback</a> &middot; <a href="http://socalcontest.org/current/prev_probs/roofs.html">live</a></div>
+
+<I><center>Southern California Regional of the ACM International Collegiate Programming Contest</I></center><HR>
+
+<H1 align=center><i> PREVIOUS CONTEST 
+PROBLEM</i></H1>
+<HR>
+
+<H2> Swamp County Roofs  </H2>
+<P>
+The Swamp County Environmental Office is concerned about the number of
+structures in the county.  They have a theory that all the rain water
+landing on roofs of buildings, parking lots, roads, and highways is going
+down the sewage system instead of draining to the ecologically
+sensitive and historically important swamp land the county is famous
+for.
+<P>
+Your team has been hired to do the analysis of rain water captured by
+building roofs.  The Planning Commission, which processes all building
+permits, and hence knows the plans of every structure in the county, will
+provide the data.  Their database contains a set of measurements for
+the roofs of every building on every lot in the county.
+<P>
+The Engineering staff of the Planning Commission has determined that all
+the roofs in the county can be represented by one or more
+quadrilaterals.  Each quadrilateral has the following characteristics:
+<P>
+<P> length of baseline, in feet;
+<P> length of ridgeline, in feet;
+<P> distance between baseline and ridgeline, in feet;
+<P> and inclination of the roof segment, in degrees.
+<P>
+The baseline is always parallel to the ridgeline.  A roof segment is
+always flat, but may be inclined.  The inclination of the segment occurs
+along the baseline or ridgeline axis.  A roof segment that is inclined
+90 degrees is a wall that is assumed to have negligible
+thickness, and hence gathers no rain---such a segment will not appear in the
+data.  Assume that the buildings are on level land, and that no
+roof segment overlaps any other.  A roof segment may have either a baseline or
+ridgeline length of zero (such a segment is actually a
+triangle).  A lot may contain one or more buildings, but your program need only
+compute the area covered by roofs on a lot-by-lot basis.
+<P>
+Each lot is represented by a series of numbers separated from each other
+by white space
+and/or new-lines.  The lot size, in square feet, is followed by a list
+of roof segments.  Each roof segment will consist of the length of the
+baseline, the length of the ridgeline, the distance between the
+baseline and the ridgeline, and the inclination.  Each lot description 
+including the last will end with a blank line.
+<P>
+For each lot compute and print the following statistics:  the total
+roof surface area of buildings in square feet,
+the total floor space covered by roofs in square feet,
+and the percentage of rain intercepted by roofs.  Print these values in
+labeled columns, one lot per line, with two digits after the decimal point.
+Print percent signs after the percentage of rain figures.
+<P>
+At the end of the run compute and print the following statistics:  the
+total roof surface area of all roofs in the county,
+the total floor space covered by roofs in the county,
+the overall percentage of rain intercepted by roofs,
+the average roof surface area on a lot, 
+and the average floor space covered by roofs on a lot.  Skip a line after the
+per-lot listing and print these values on separate lines with appropriate 
+labels.  Print each value with two digits after the decimal point.  Print a
+percent sign after the overall percentage of rain value.  Use a report format
+similar to that of the sample output below.
+<P>
+One of the reasons Swamp County has remained so is the relative lack of
+wind in the county---you
+may therefore assume that all rain falls vertically.
+<P>
+<H3> Sample Input </H3>
+<PRE>
+100 10 10 10 60
+10 10 10 60
+
+200 5 10.5 5 30  10 10 7.5 45
+
+</PRE>
+ <H3> Sample Output</H3>
+<PRE>
+Roof Area     Floor Area     % Covered
+---------     ----------     ---------
+   200.00         100.00       100.00%
+   113.75          86.59        43.30%
+ 
+Total surface area of roofs      313.75
+Total area covered by roofs      186.59
+Percentage of total area covered by roofs   62.20%
+Average roof surface area per lot          156.88
+Average floor space covered per lot         93.30
+</PRE>
+<P>
+<BR><HR>
+Copyright &#169; 1995 ACM Southern California Regional Programming Contest
+</BODY>
+</html>

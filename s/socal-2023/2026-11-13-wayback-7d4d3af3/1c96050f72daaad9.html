@@ -1,0 +1,85 @@
+<html><HEAD>
+<meta charset="utf-8">
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="http://socalcontest.org/current/prev_probs/fifthbank.html">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+<TITLE>Fifth Bank of Swamp County</TITLE>
+</HEAD>
+<BODY>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="http://socalcontest.org/current/prev_probs/fifthbank.html">http://socalcontest.org/current/prev_probs/fifthbank.html (2022-12-09 19:41)</a> (Wayback snapshot 2022-12-09 19:41; website copy, 18 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/socal-2023.html">socal-2023</a> &middot; <a href="https://web.archive.org/web/20221209194135/http://socalcontest.org/current/prev_probs/fifthbank.html">wayback</a> &middot; <a href="http://socalcontest.org/current/prev_probs/fifthbank.html">live</a></div>
+
+<I><center>Southern California Regional of the ACM International Collegiate Programming Contest</I></center><HR>
+
+<H1 align=center><i> PREVIOUS CONTEST 
+PROBLEM</i></H1>
+<HR>
+<H2> Fifth Bank of Swamp County </H2>
+<P>
+In response to overwhelming customer complaints, the Fifth Bank of Swamp County
+has finally decided to produce a listing of cleared checks at the end of each
+customer's checking account statement.  The current statements list only the
+transaction history, sorted by date, which includes all deposits, withdrawals
+and fee assessments in addition to cleared checks.  The code to generate the
+current statements was written by programmers with degrees in math; these
+programmers have for years argued that all ''necessary and sufficient''
+information is contained in the transaction history, and any further output is
+unnecessary and wasteful.  In order to minimize the cost of the software
+change, the bank has laid off the entire programming staff and has chosen
+instead to outsource the job to part-time student labor as a weekend
+project.
+<P>
+The cleared check summary will list all checks which cleared the bank during
+the statement reporting period.  The summary will be sorted in ascending order
+by check number, and will report the dollar amount of the check and date the 
+check cleared.  To improve the usefulness of the list, any
+out-of-sequence check numbers should have an asterisk (*) printed next to
+them.  An out-of-sequence check number is one which, when sorted, does not
+immediately succeed the previously cleared check number.
+<P>
+The input to the check summary program consists of a check transaction history,
+sorted in ascending order by date.  There will be one input line for each
+check, consisting of the transaction date in yy/mm/dd format, white space, the
+check number (an integer between 1 and 9999), white space, and the amount
+of the check in dollars and cents.
+<P>
+The output should be displayed in three columns, with all checks sorted in
+column order (see the sample output).  Do not print any more rows than
+necessary, and always fill the middle column before spilling over to the
+last column.  Each column should be separated from the others by three spaces
+and have the following format:
+<P>
+<PRE>
+<BR>nnnn* dddddd.cc yy/mm/dd
+</PRE>
+<P>
+where ''nnnn'' is the check number with leading zeroes suppressed, ''*'' is the
+optional out-of-sequence indicator (use a space if in sequence), and 
+''dddddd.cc'' is the dollar and cent value of the check, with leading zeroes
+suppressed.  If the check is for less than one dollar, print a zero before the
+decimal point.
+All checks for $1 million or more require special processing and are not 
+handled through the bank's normal check clearing process; such checks will not
+appear on these statements.  There is no need to paginate the output.
+
+<H3> Sample Input</H3>
+<PRE>
+93/10/01 998  .65
+93/10/01 999 123.89
+93/10/05 996 29.99
+93/10/06 993 116.52
+93/10/12 995 418.00
+93/10/15 1001 15045.00
+93/10/27 1000 840.85
+</PRE>
+<H3> Sample Output</H3>
+<PRE>
+ 993     116.52 93/10/06    998*      0.65 93/10/01   1001   15045.00 93/10/15
+ 995*    418.00 93/10/12    999     123.89 93/10/01
+ 996      29.99 93/10/05   1000     840.85 93/10/27
+</PRE>
+<BR><HR>
+Copyright &#169; 1995 ACM Southern California Regional Programming Contest
+</BODY>
+</html>
